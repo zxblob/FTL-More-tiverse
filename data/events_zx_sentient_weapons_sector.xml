@@ -1,0 +1,151 @@
+
+<!--
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+IMPORTANT NOTE
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Sentient Weapons speak like this :
+- Similar to Lanius -> Mechanical and Short (still include "is" "are" and other small Words)
+- They Speak like this : [ (important) Noun or Name ] (( (important) verb) )) (adjective)
+-->
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FTL>
+
+    <event name="Lanius_Sentient_Weapon_Relations">
+        <text>You find yourself in a Beacon scrapped of all Resources, not just valuable ones but any worthless junk as well.
+        You see a Lanius Ship in the distance. It hasn't noticed you yet.</text>
+        <choice>
+            <text>Approach the Lanius.</text>
+            <event load="Lanius_Sentient_Weapon_Relations_Approach"/>
+        </choice>
+        <choice>
+            <text>Don't risk any altercation with the Lanius and leave.</text>
+            <event/>
+        </choice>
+    </event>
+
+    <event name="Lanius_Sentient_Weapon_Relations_Ship_Destroy">
+        <text>The Lanius sends a last communication: "Federation Superior"</text>
+        <autoReward level="LOW">standard</autoReward>
+    </event>
+
+    <ship name="Lanius_Sentient_Weapon_Relations_Ship" auto_blueprint="MU_LANIUS_GUARD">
+        <crew>
+            <crewMember prop="0.2" type="lanius_welder"/>
+            <crewMember prop="0.8" type="lanius"/>
+        </crew>
+        <destroyed load="Lanius_Sentient_Weapon_Relations_Ship_Destroy"/>
+    </ship>
+
+    <event name="Lanius_Sentient_Weapon_Relations_Approach">
+        <text>You approach the vessel, and their radars pick you up immediately. Strangely, the Lanius doesn't react to your presence and continues to stay still.</text>
+        <ship load="Lanius_Sentient_Weapon_Relations_Ship" hostile="false"/>
+        <choice>
+            <text>Try to communicate with the Lanius.</text>
+            <event>
+                <text>Surprisingly the Lanius responds instantly: "Federation destroy Auto Ships, Lanius eat, Federation Friend. Sentient Weapon destroy Auto Ships, Lanius eat, Sentient Weapons Friend. Sentient Weapons welcome. Federation Sentient Weapon most welcome."</text>
+                <choice>
+                    <text>Request aid to help destroy more Auto Ships.</text>
+                    <event>
+                        <text>"Yes, Yes, Yes. Must eat. Auto Ship Favorite Meal. Federation Name 'Delicacy'"</text>
+                        <autoReward level="LOW">standard</autoReward>
+                    </event>
+                </choice>
+                <choice req="zx_sentient_weapon_basic" hidden="true">
+                    <text>(Sentient Weapon) "[Friend] of [Lanius] onboard of [Federation Vessel], ((request)) [Aid] for further [Auto Ship] destruction."</text>
+                    <event>
+                        <text>"Friend of Swarm welcome always. Friend destroy many Auto Ships, Lanius never Hungry anymore."</text>
+                        <autoReward level="HIGH">standard</autoReward>
+                    </event>
+                </choice>
+                <choice>
+                    <text>Tell the Lanius that the Federation also has Auto Ships.</text>
+                    <event>
+                        <text>"Sentient Weapon say all Auto Ships Inferior to Sentient Weapon. Federation must be inferior." They power up their weapons.</text>
+                        <ship hostile="true"/>
+                    </event>
+                </choice>
+                <choice>
+                    <text>Ignore the Lanius and leave.</text>
+                    <event/>
+                </choice>
+            </event>
+        </choice>
+        <choice>
+            <text>This seems weird, it might be for the better if you leave.</text>
+            <event/>
+        </choice>
+    </event>
+    <sectorDescription name="ZX_SENTIENT_WEAPON_SECTOR" unique="false">
+    	<nameList>
+    		<name>Sentient Space</name>
+    	</nameList>
+    	<trackList>
+    		<track>engi</track>
+    		<track>cosmos</track>
+    		<track>distant</track>
+    		<track>hacking</track>
+    	</trackList>
+    	<rarityList>
+    		<blueprint name="human" rarity="5"/>
+    		<blueprint name="human_medic" rarity="0"/>
+    		<blueprint name="human_engineer" rarity="0"/>
+    		<blueprint name="engi" rarity="1"/>
+    		<blueprint name="engi_separatist" rarity="4"/>
+    		<blueprint name="zoltan" rarity="2"/>
+    		<blueprint name="zoltan_monk" rarity="0"/>
+    		<blueprint name="zoltan_devotee" rarity="0"/>
+    		<blueprint name="rock" rarity="0"/>
+    		<blueprint name="rock_outcast" rarity="0"/>
+    		<blueprint name="rock_commando" rarity="0"/>
+    		<blueprint name="mantis" rarity="4"/>
+    		<blueprint name="mantis_free" rarity="0"/>
+    		<blueprint name="slug" rarity="0"/>
+    		<blueprint name="slug_clansman" rarity="0"/>
+    		<blueprint name="shell" rarity="0"/>
+    		<blueprint name="shell_scientist" rarity="0"/>
+    		<blueprint name="shell_mechanic" rarity="0"/>
+    		<blueprint name="shell_guardian" rarity="0"/>
+    		<blueprint name="crystal" rarity="0"/>
+    		<blueprint name="crystal_liberator" rarity="0"/>
+    		<blueprint name="orchid" rarity="0"/>
+    		<blueprint name="orchid_vampweed" rarity="0"/>
+    		<blueprint name="leech" rarity="0"/>
+    		<blueprint name="lanius" rarity="0"/>
+    		<blueprint name="phantom" rarity="0"/>
+    		<blueprint name="phantom_goul" rarity="0"/>
+    		<blueprint name="phantom_mare" rarity="0"/>
+    		<blueprint name="phantom_wraith" rarity="0"/>
+    	</rarityList>
+    	<startEvent>ENTER_ZX_SENTIENT_WEAPONS</startEvent>
+    	<removeFirstBeaconNebula/>
+    	<exitBeacon event="FINISH_BEACON_ENGI" nebulaEvent="FINISH_BEACON_NEBULA" rebelEvent="FINISH_BEACON_FLEET_ELITE"/>
+    	<rebelBeacon event="FLEET_THREAT_LOW" nebulaEvent="NEBULA_LIGHT_FLEET_THREAT_LOW"/>
+    	<event name="MV_TRAVELER" min="1" max="1"/>
+    	<event name="SYLVAN_CHANCE" min="0" max="1"/>
+    	<event name="HARMONY_LINK_DEFAULT" min="1" max="1"/>
+    	<event name="RUINS_ENGI" min="0" max="1"/>
+    	<event name="OUTPOST_ENGI_SPAWNER" min="0" max="1"/>
+    	<event name="STORELIST_ENGI" min="2" max="3"/>
+    	<event name="ITEMS_ENGI_MV" min="3" max="4"/>
+    	<event name="NEUTRAL_ENGI_MV_ZX_SENTIENT_WEAPON" min="4" max="5"/>
+    	<event name="DISTRESS_ENGI_MV" min="1" max="2"/>
+    	<event name="QUESTS_ENGI_MV" min="1" max="1"/>
+    	<event name="HOSTILE_ENGI_MV" min="4" max="6"/>
+    	<event name="PIRACY_LIST" min="0" max="2"/>
+    	<event name="FILLER_LIST" min="5" max="5"/>
+    </sectorDescription>
+    <event name="ENTER_ZX_SENTIENT_WEAPONS">
+        <text>Somethiong</text>
+    </event>
+
+</FTL>
+

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Copyright (c) 2012 by Subset Games. All rights reserved.-->
+<img x="-170" y="-104" w="741" h="628" />
+<offsets>
+	<floor x="164" y="98" />
+	<cloak x="0" y="0" />
+</offsets>
+<weaponMounts>
+	<mount x="490" y="75" rotate="true" mirror="true" gib="-1" slide="right" />
+	<mount x="490" y="553" rotate="true" mirror="false" gib="-1" slide="right" />
+	<mount x="269" y="42" rotate="true" mirror="true" gib="-1" slide="up" />
+	<mount x="269" y="586" rotate="true" mirror="false" gib="-1" slide="down" />
+</weaponMounts>
+<explosion />
+

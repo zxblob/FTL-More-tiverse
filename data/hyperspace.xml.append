@@ -1,0 +1,145 @@
+
+<!-- <mod:findLike type="crew" limit="1">
+  <mod-append:race name="unique_zx_francis">
+		<animSheet>unique_zx_francis</animSheet>
+		<essential>1</essential>
+		<repairSpeed>0.5</repairSpeed>
+		<moveSpeedMultiplier>1.2</moveSpeedMultiplier>
+		<damageMultiplier>2.5</damageMultiplier>
+		<animBase>mantis</animBase>
+		<deathSounds>
+			<deathSound>mantisDeath</deathSound>
+		</deathSounds>
+		<shootingSounds>
+			<shootingSound>mantisSpit1</shootingSound>
+			<shootingSound>mantisSpit2</shootingSound>
+			<shootingSound>mantisSpit3</shootingSound>
+		</shootingSounds>
+		<passiveStatBoosts>
+			<statBoost name="statBoost">
+				<statBoost name="damageMultiplier">
+                    <boostType>MULT</boostType>
+					<amount>0.85</amount>
+                    <shipTarget>CURRENT_ROOM</shipTarget>
+					<crewTarget>ALLIES</crewTarget>
+					<affectsSelf>false</affectsSelf>
+					<priority>0</priority>
+					<whiteList>
+						<unique_kaz/>
+					</whiteList>
+				</statBoost>
+				<shipTarget>CURRENT_ROOM</shipTarget>
+				<crewTarget>ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+			</statBoost>
+		</passiveStatBoosts>
+		<powerEffect>
+			<cooldown>10</cooldown>
+			<req type="enemy">
+				<aiDisabled/>
+			</req>
+			<!--<powerSounds>
+				<powerSound>kaz_swipe</powerSound>
+			</powerSounds>
+			<jumpCooldown>full</jumpCooldown>
+			<buttonText>SWIPE</buttonText>
+			<tooltip>[COOLDOWN:10s  DURATION:1s]
+                Massively increases combat damage for a very short window of time.</tooltip>
+			<cooldownColor r="231" g="78" b="57"/>
+			<temporaryEffect>
+				<duration>1</duration>
+				<cooldownColor r="162" g="58" b="44"/>
+				<damageMultiplier>20</damageMultiplier>
+			</temporaryEffect>
+		</powerEffect>
+  </mod-append:race>
+</mod:findLike> -->
+
+<events>
+	<eventFile>zx_sentient_weapons_sector</eventFile>
+	<eventFile>sector_zx_sentient_weapon</eventFile>
+</events>
+<crew>
+	<race name="zx_sentient_weapon">
+		<maxHealth>175</maxHealth>
+		<moveSpeedMultiplier>0.75</moveSpeedMultiplier>
+		<repairSpeed>1.0</repairSpeed>
+		<damageMultiplier>1</damageMultiplier>
+		<rangedDamageMultiplier>0.15</rangedDamageMultiplier>
+		<shootTimer min="100" max="130"/>              
+		<animBase>human</animBase>
+		<canSuffocate>false</canSuffocate>
+		<cloneLoseSkills>false</cloneLoseSkills>
+		<nameRace>Sentient Weapons</nameRace>
+		<resistsMindControl>true</resistsMindControl>
+		<skills>
+			<piloting req="13"/>
+			<engines req="13"/>
+			<shields req="50"/>
+			<weapons req="58"/>
+			<repair req="16"/>
+			<combat req="7"/>
+		</skills>
+	</race>
+	<race name="zx_sentient_weapon_elite">
+		<maxHealth>225</maxHealth>
+		<moveSpeedMultiplier>0.75</moveSpeedMultiplier>
+		<repairSpeed>1.0</repairSpeed>
+		<damageMultiplier>1.0</damageMultiplier>
+		<rangedDamageMultiplier>0.2</rangedDamageMultiplier>
+		<shootTimer min="100" max="130"/>              
+		<animBase>human</animBase>
+		<canBurn>true</canBurn>
+		<canSuffocate>false</canSuffocate>
+		<deathEffect>
+			<fireChance>100</fireChance>
+		</deathEffect>
+		<deathSounds>
+			<deathSound>engiDeath</deathSound>
+		</deathSounds>
+		<fireDamageMultiplier>0.5</fireDamageMultiplier>
+		<resistsMindControl>true</resistsMindControl>
+		<skills>
+			<piloting req="13"/>
+			<engines req="13"/>
+			<shields req="50"/>
+			<weapons req="58"/>
+			<repair req="16"/>
+			<combat req="7"/>
+		</skills>
+		<shootingSounds><shootingSound>fire_blast</shootingSound></shootingSounds>
+	</race>
+</crew>
+
+<mod:findLike type="ships" limit="1">
+
+	<mod-append:ship name="PLAYER_SHIP_ZX_SENTIENT_WEAPON" a="true" b="true" c="true" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON">
+		<hiddenAug>SHIP_AUTO</hiddenAug>
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<crewLimit>8</crewLimit>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_2">
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<hiddenAug>SHIP_AUTO</hiddenAug>
+		<crewLimit>10</crewLimit>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_3">
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<hiddenAug>SHIP_AUTO</hiddenAug>
+		<crewLimit>8</crewLimit>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+</mod:findLike>
+
+<!-- <mod:findLike> type="scripts">
+    <mod-append:script>zx_scripts/zx_lua.lua</mod-append:script>
+</mod:findLike>
+-->
+
+
+
+
+

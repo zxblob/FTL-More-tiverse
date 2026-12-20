@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Copyright (c) 2012 by Subset Games. All rights reserved.-->
+<img x="-10" y="-45" w="300" h="300" />
+<offsets>
+	<floor x="150" y="150" />
+	<cloak x="150" y="150" />
+</offsets>
+<weaponMounts>
+	<mount x="262" y="69" rotate="false" mirror="false" gib="-1" slide="right" />
+	<mount x="37" y="70" rotate="false" mirror="true" gib="-1" slide="left" />
+</weaponMounts>
+<explosion />
+

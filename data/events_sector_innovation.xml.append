@@ -1,0 +1,12 @@
+<mod:findName type="event" name="EVENTNAME">
+    <mod-append:choice blue="false">
+        <text>TEXT STUFF</text>
+        <event>
+            <text>AAAA</text>
+            <choice hidden="true">
+                <text>Continue...</text>
+                <event load="COMBAT_CHECK"/>
+            </choice>
+        </event>
+    </mod-append:choice>
+</mod:findName>

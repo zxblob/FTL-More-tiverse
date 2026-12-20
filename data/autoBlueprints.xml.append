@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<shipBlueprint name="zx_sentient_weapon_assualt" layout="zx_sentient_weapon_assualt" img="zx_sentient_weapon_assualt">
+	<class id="text_zx_sentient_weapon_assualt_class">Sentient Weapon Assualt</class>
+	<minSector>1</minSector>
+	<maxSector>8</maxSector>
+	<systemList>
+		<clonebay power="1" max="2" room="4" start="true" />
+		<drones power="1" max="5" room="6" start="true" />
+		<engines power="1" max="4" room="5" start="true" />
+		<hacking power="1" max="2" room="3" start="false" />
+		<pilot power="1" max="2" room="0" start="true" />
+		<shields power="1" max="7" room="2" start="true" />
+		<weapons power="1" max="8" room="1" start="true" />
+	</systemList>
+	<weaponSlots>2</weaponSlots>
+	<droneSlots>2</droneSlots>
+	<weaponList missiles="8" count="2" load="LIST_WEAPONS_AUTO" />
+	<droneList drones="8" count="2" load="LIST_DRONES_SEPARATIST" />
+	<health amount="10" />
+	<maxPower amount="10" />
+	<boardingAI>sabotage</boardingAI>
+	<aug name="DRONE_SPEED" />
+</shipBlueprint>
+

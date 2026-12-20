@@ -1,0 +1,5 @@
+<mod:findName type="sectorType" name="UNKNOWN">
+</mod:findName>
+<mod:findName type="sectorType" name="SECTOR_LIST_NEUTRAL">
+	<mod-append:sector>ZX_SENTIENT_WEAPON_SECTOR</mod-append:sector>
+</mod:findName>

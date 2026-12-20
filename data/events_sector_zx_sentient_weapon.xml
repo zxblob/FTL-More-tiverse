@@ -1,0 +1,35 @@
+<eventList name="STORELIST_DROPPOINT_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of STORELIST_DROPPOINT -->
+	<event load="STORELIST_DROPPOINT"/>
+</eventList>
+<eventList name="ITEMS_DROPPOINT_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of ITEMS_DROPPOINT -->
+	<event load="ITEMS_DROPPOINT"/>
+</eventList>
+<eventList name="NEUTRAL_DROPPOINT_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of NEUTRAL_DROPPOINT -->
+	<event load="NEUTRAL_DROPPOINT"/>
+</eventList>
+<eventList name="DISTRESS_DROPPOINT_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of DISTRESS_DROPPOINT -->
+	<event load="DISTRESS_DROPPOINT"/>
+</eventList>
+<eventList name="QUEST_DROPPOINT_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of QUEST_DROPPOINT -->
+	<event load="QUEST_DROPPOINT"/>
+</eventList>
+<eventList name="HOSTILE_DROPPOINT_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of HOSTILE_DROPPOINT -->
+	<event load="HOSTILE_DROPPOINT"/>
+</eventList>
+<eventList name="FILLER_LIST_DROPPOINT_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of FILLER_LIST_DROPPOINT -->
+	<event load="FILLER_LIST_DROPPOINT"/>
+</eventList>
+<eventList name="NEUTRAL_ENGI_MV_ZX_SENTIENT_WEAPON">
+	<!-- the events of ZX_SENTIENT_WEAPON_SECTOR; until there are some of its own, those of NEUTRAL_ENGI_MV -->
+	<event load="NEUTRAL_ENGI_MV"/>
+</eventList>
+<event name="ZX_SW_AUTOSHIP_GIVE_SCRAP_BACK">
+	<text>Deez</text>
+</event>

@@ -1,0 +1,377 @@
+<!--<crewBlueprint name="unique_zx_francis">
+	<desc> Insert Desc here
+
+	Inherited Mantis stats: halved repair speed, 1.2x movement speed</desc>
+	<title>placeholder</title>
+	<short>Francis</short>
+	<cost>100</cost>
+	<rarity>0</rarity>
+	<powerList>
+		<power>Active Ability: For a very brief moment, combat damage is massively increased</power>
+		<power>Inflicts 2.5x damage in crew combat</power>
+		<power>Combat damage decreases by 15% for every allied crew in the room</power>
+	</powerList>
+	<colorList>
+		<layer>
+			<color r="17" g="103" b="100" a="0.7"/>
+			<color r="223" g="95" b="2" a="0.5"/>
+			<color r="119" g="200" b="45" a="0.6"/>
+			<color r="119" g="165" b="45" a="0" />
+			<color r="156" g="156" b="35" a="0.5" />
+			<color r="80" g="98" b="33" a="0.7"/>
+			<color r="51" g="241" b="0" a="0.9" />
+			<color r="111" g="241" b="207" a="0.9" />
+			<color r="255" g="0" b="0" a="0.2" />
+
+			<color r="207" g="52" b="52" a="0.7" /> <!--red
+			<color r="52" g="207" b="180" a="0.7" /> <!--cyan
+			<color r="52" g="140" b="207" a="0.7" /> <!--blue
+			<color r="249" g="75" b="227" a="0.5" /> <!--pink
+			<color r="231" g="231" b="231" a="0.8" /> <!--white
+		</layer>
+		<layer>
+			<color r="255" g="255" b="255" a="1"/>
+		</layer>
+	</colorList>
+</crewBlueprint>-->
+
+
+<weaponBlueprint name="ZX_PINPOINT_YURI">
+	<type>BEAM</type>
+	<tip>tip_madness</tip>
+	<title>Yuri Beam</title>
+	<short>Yuri Beam</short>
+	<desc>haha ✂ ️✂ ️✂ ️✂️</desc>
+	<tooltip>Pinpoint weapon, 3 Damage </tooltip>
+	<damage>3</damage>
+	<sysDamage>1.5</sysDamage>
+	<persDamage>0.5</persDamage>
+	<sp>2</sp>
+	<fireChance>2</fireChance>
+	<breachChance>50</breachChance>
+	<cooldown>12.5</cooldown>
+	<power>3</power>
+	<cost>75</cost>
+	<bp>7</bp>
+	<mv-prideBeam/>
+	<statBoosts>
+		<statBoost name="silenced">
+			<boostType>SET</boostType>
+			<value>true</value>
+			<shipTarget>ALL</shipTarget>
+			<crewTarget>ALL</crewTarget>
+			<droneTarget>CREW</droneTarget>
+			<affectsSelf>false</affectsSelf>
+			<duration>25</duration>
+			<blackList>
+				<slug_hektar_box/>
+				<unique_billy_box/>
+				<unique_irwin_demon/>
+				<unique_dessius/>
+				<siren/>
+				<siren_harpy/>
+				<eldritch_thing/>
+				<eldritch_thing_weak/>
+				<eldritch_cat/>
+				<gnome/>
+			</blackList>
+			<boostAnim>madness</boostAnim>
+		</statBoost>
+	</statBoosts>
+	<rarity>0</rarity>
+	<length>1</length>
+	<image>beam_contact</image>
+	<launchSounds>
+		<sound>beam2</sound>
+	</launchSounds>
+	<weaponArt>zx_beam_yuri</weaponArt>
+	<iconReplace>rhymer_gun_icon</iconReplace>
+	<iconImage>beam</iconImage>
+	<noSysDamage>true</noSysDamage>
+</weaponBlueprint>
+<crewBlueprint name="zx_sentient_weapon">
+	<desc>Once built by Pinnacle Robotics, now independent and on the Loose.</desc>
+	<cost>175</cost>
+	<bp>2</bp>
+	<title>Sentient Weapon</title>
+	<short>Sentient Weapon</short>
+	<rarity>0</rarity>
+	<powerList>
+		<power>- Higly Increased Firerate, at the Cost of Damage in both Melee and Ranged Combat.</power>
+	</powerList>
+</crewBlueprint>
+<crewBlueprint name="zx_sentient_weapon_elite">
+	<desc>Once meant for welding for Pinnacle Robotics, now a Fearful Opponent with flamming Capabilities.</desc>
+	<cost>215</cost>
+	<bp>2</bp>
+	<title>Sentient Annihilator</title>
+	<short>Sentient Annihilator</short>
+	<rarity>0</rarity>
+	<powerList>
+		<power>No special abilities</power>
+	</powerList>
+</crewBlueprint>
+
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON" layout="mup_zxsentientweapon_a" img="mup_zxsentientweapon_a">
+	<class>Sentient Weapon Cruiser</class>
+	<name>Zenith</name>
+	<desc>Rogue robots once built by the Pinnacle Robots, now working for themselves aboard this cruiser.</desc>
+	<systemList>
+		<battery power="1" room="21" start="false" img="room_battery_3" />
+		<cloaking power="1" room="26" start="false" img="room_cloaking_12" />
+		<clonebay power="1" room="23" start="false">
+			<slot>
+				<number>1</number>
+			</slot>
+		</clonebay>
+		<doors power="1" room="8" start="true" img="room_doors_8">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</doors>
+		<drones power="2" max="8" room="17" start="true" img="room_drones_11" />
+		<engines power="2" room="1" start="true" img="room_engines_2">
+			<slot>
+				<direction>down</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="1" room="18" start="false" img="room_hacking_7" />
+		<medbay power="1" room="23" start="true" img="room_medbay">
+			<slot>
+				<number>1</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="24" start="false" img="room_mind" />
+		<oxygen power="1" room="2" start="true" img="room_oxygen_12" />
+		<pilot power="1" room="0" start="true" img="room_pilot_5">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="9" start="true" img="room_sensors_7">
+			<slot>
+				<direction>down</direction>
+				<number>3</number>
+			</slot>
+		</sensors>
+		<shields power="2" max="8" room="16" start="true" img="room_shields_4">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</shields>
+		<teleporter power="1" room="22" start="false" />
+		<temporal power="1" room="25" start="false" img="room_temporal_5" />
+		<weapons power="2" room="15" start="true" img="room_weapons">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>4</weaponSlots>
+	<droneSlots>2</droneSlots>
+	<weaponList missiles="9" count="4">
+		<weapon name="MISSILES_2" />
+		<weapon name="FOCUS_2" />
+	</weaponList>
+	<droneList drones="7" count="2" start="true">
+		<drone name="REPAIR" />
+	</droneList>
+	<health amount="30" />
+	<maxPower amount="7" />
+	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="zx_sentient_weapon" />
+	<mv-mapImage>map_icon_ship</mv-mapImage>
+</shipBlueprint>
+
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_2" layout="mup_zxsentientweapon_b" img="mup_zxsentientweapon_b">
+	<class>Sentient Weapon Cruiser</class>
+	<name>The Silver Psion</name>
+	<desc>This ship is a result of the alliance between the Lanius and the Sentient Weapons.</desc>
+	<systemList>
+		<battery power="1" room="16" start="false" img="room_battery_7" />
+		<cloaking power="1" room="3" start="false" img="room_cloaking_13" />
+		<clonebay power="1" room="24" start="false">
+			<slot>
+				<number>1</number>
+			</slot>
+		</clonebay>
+		<doors power="2" room="20" start="true" img="room_doors_10">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</doors>
+		<drones power="2" max="8" room="14" start="false" img="room_drones" />
+		<engines power="2" room="2" start="true" img="room_engines_11">
+			<slot>
+				<direction>down</direction>
+				<number>3</number>
+			</slot>
+		</engines>
+		<hacking power="1" room="18" start="false" img="room_hacking_3" />
+		<medbay power="2" room="24" start="true" img="room_medbay">
+			<slot>
+				<number>1</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="12" start="false" img="room_mind_5" />
+		<oxygen power="1" room="13" start="false" img="room_oxygen_2" />
+		<pilot power="1" room="1" start="true" img="room_pilot">
+			<slot>
+				<direction>right</direction>
+				<number>0</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="22" start="true" img="room_sensors">
+			<slot>
+				<direction>down</direction>
+				<number>1</number>
+			</slot>
+		</sensors>
+		<shields power="3" room="21" start="true" img="room_shields_9">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</shields>
+		<teleporter power="2" room="23" start="true" />
+		<temporal power="1" room="19" start="false" img="room_temporal_3" />
+		<weapons power="2" room="11" start="false" img="room_weapons">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>3</weaponSlots>
+	<droneSlots>3</droneSlots>
+	<weaponList missiles="0" count="3" />
+	<droneList drones="0" count="3" />
+	<health amount="30" />
+	<maxPower amount="8" />
+	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="lanius" />
+	<crewCount amount="1" class="lanius" />
+	<aug name="COMBAT_OXYGEN_JAMMER" />
+	<aug name="EX_ZOLTAN_BYPASS" />
+	<mv-mapImage>map_icon_ship</mv-mapImage>
+</shipBlueprint>
+
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_3" layout="mup_zxsentientweapon_c" img="mup_zxsentientweapon_c">
+	<class>Sentient Weapon Cruiser</class>
+	<name>Major Boom</name>
+	<desc>This powerful cruiser was built by the Sentient Weapons in honor of Pinnacle Robotics' Boom Artillery.</desc>
+	<systemList>
+		<artillery power="1" room="3" start="true" weapon="ARTILLERY_MFK_2" img="room_artillery_4" />
+		<battery power="1" room="18" start="false" img="room_battery" />
+		<cloaking power="1" room="20" start="false" img="room_cloaking_3" />
+		<clonebay power="1" room="11" start="false">
+			<slot>
+				<number>0</number>
+			</slot>
+		</clonebay>
+		<doors power="1" room="7" start="false" img="room_doors_3">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</doors>
+		<drones power="2" max="8" room="9" start="false" img="room_drones_9" />
+		<engines power="2" room="1" start="true" img="room_engines_2">
+			<slot>
+				<direction>down</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="1" room="16" start="false" img="room_hacking_9" />
+		<medbay power="1" room="11" start="true" img="room_medbay_4">
+			<slot>
+				<number>0</number>
+			</slot>
+		</medbay>
+		<mind power="1" room="19" start="false" img="room_mind_12" />
+		<oxygen power="1" room="4" start="true" img="room_oxygen_13" />
+		<pilot power="1" room="0" start="true" img="room_pilot_4">
+			<slot>
+				<direction>right</direction>
+				<number>0</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="8" start="true" img="room_sensors_2">
+			<slot>
+				<direction>up</direction>
+				<number>0</number>
+			</slot>
+		</sensors>
+		<shields power="2" max="5" room="6" start="true" img="room_shields">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</shields>
+		<teleporter power="1" room="5" start="false" />
+		<temporal power="1" room="13" start="false" img="room_temporal_3" />
+		<weapons power="2" room="2" start="true" img="room_weapons_13">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>3</weaponSlots>
+	<droneSlots>2</droneSlots>
+	<weaponList missiles="15" count="3">
+		<weapon name="MISSILES_3" />
+	</weaponList>
+	<droneList drones="0" count="2" />
+	<health amount="30" />
+	<maxPower amount="7" />
+	<crewCount amount="1" class="zx_sentient_weapon_elite" />
+	<crewCount amount="1" class="lanius_welder" />
+	<mv-mapImage>map_icon_ship</mv-mapImage>
+</shipBlueprint>
+<weaponBlueprint name="ZX_SENTIENT_WEAPON_LOOT_MISSILE_3">
+	<type>MISSILES</type>
+	<title>'Hermes' Heavy Missiles</title>
+	<short>'Hermes'</short>
+	<desc>Special Loot Weapon. See Tooltip in Inventory to see improvements over base Version.</desc>
+	<tooltip>+1 Missle Shot -1 Damage +2 Cooldown</tooltip>
+	<damage>2</damage>
+	<missiles>1</missiles>
+	<accuracyMod>10</accuracyMod>
+	<speed>50</speed>
+	<shots>2</shots>
+	<sp>10</sp>
+	<fireChance>3</fireChance>
+	<breachChance>3</breachChance>
+	<stunChance>4</stunChance>
+	<cooldown>17</cooldown>
+	<power>2</power>
+	<cost>80</cost>
+	<bp>6</bp>
+	<rarity>0</rarity>
+	<image>missile_heavy_2</image>
+	<launchSounds>
+		<sound>smallMissile1</sound>
+		<sound>smallMissile2</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>explosion_heavy</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>zx_sentient_weapon_loot_missile_3</weaponArt>
+	<iconImage>missile</iconImage>
+</weaponBlueprint>
