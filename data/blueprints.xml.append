@@ -90,8 +90,8 @@
 	<noSysDamage>true</noSysDamage>
 </weaponBlueprint>
 <crewBlueprint name="zx_sentient_weapon">
-	<desc>Once built by Pinnacle Robotics, now independent and on the Loose.</desc>
-	<cost>175</cost>
+	<desc>The Sentient Weapons that once went Rogue during the Rusting Hulk event, in a new Form that's adapted to the Multiverse.</desc>
+	<cost>75</cost>
 	<bp>2</bp>
 	<title>Sentient Weapon</title>
 	<short>Sentient Weapon</short>
@@ -101,8 +101,8 @@
 	</powerList>
 </crewBlueprint>
 <crewBlueprint name="zx_sentient_weapon_elite">
-	<desc>Once meant for welding for Pinnacle Robotics, now a Fearful Opponent with flamming Capabilities.</desc>
-	<cost>215</cost>
+	<desc>A Sentient Weapon Elite, meant for total Destruction and Wrath.</desc>
+	<cost>125</cost>
 	<bp>2</bp>
 	<title>Sentient Annihilator</title>
 	<short>Sentient Annihilator</short>

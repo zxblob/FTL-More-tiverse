@@ -84,65 +84,6 @@ Sentient Weapons speak like this :
             <event/>
         </choice>
     </event>
-    <sectorDescription name="ZX_SENTIENT_WEAPON_SECTOR" unique="false">
-    	<nameList>
-    		<name>Sentient Space</name>
-    	</nameList>
-    	<trackList>
-    		<track>engi</track>
-    		<track>cosmos</track>
-    		<track>distant</track>
-    		<track>hacking</track>
-    	</trackList>
-    	<rarityList>
-    		<blueprint name="human" rarity="5"/>
-    		<blueprint name="human_medic" rarity="0"/>
-    		<blueprint name="human_engineer" rarity="0"/>
-    		<blueprint name="engi" rarity="1"/>
-    		<blueprint name="engi_separatist" rarity="4"/>
-    		<blueprint name="zoltan" rarity="2"/>
-    		<blueprint name="zoltan_monk" rarity="0"/>
-    		<blueprint name="zoltan_devotee" rarity="0"/>
-    		<blueprint name="rock" rarity="0"/>
-    		<blueprint name="rock_outcast" rarity="0"/>
-    		<blueprint name="rock_commando" rarity="0"/>
-    		<blueprint name="mantis" rarity="4"/>
-    		<blueprint name="mantis_free" rarity="0"/>
-    		<blueprint name="slug" rarity="0"/>
-    		<blueprint name="slug_clansman" rarity="0"/>
-    		<blueprint name="shell" rarity="0"/>
-    		<blueprint name="shell_scientist" rarity="0"/>
-    		<blueprint name="shell_mechanic" rarity="0"/>
-    		<blueprint name="shell_guardian" rarity="0"/>
-    		<blueprint name="crystal" rarity="0"/>
-    		<blueprint name="crystal_liberator" rarity="0"/>
-    		<blueprint name="orchid" rarity="0"/>
-    		<blueprint name="orchid_vampweed" rarity="0"/>
-    		<blueprint name="leech" rarity="0"/>
-    		<blueprint name="lanius" rarity="0"/>
-    		<blueprint name="phantom" rarity="0"/>
-    		<blueprint name="phantom_goul" rarity="0"/>
-    		<blueprint name="phantom_mare" rarity="0"/>
-    		<blueprint name="phantom_wraith" rarity="0"/>
-    	</rarityList>
-    	<startEvent>ENTER_ZX_SENTIENT_WEAPONS</startEvent>
-    	<removeFirstBeaconNebula/>
-    	<exitBeacon event="FINISH_BEACON_ENGI" nebulaEvent="FINISH_BEACON_NEBULA" rebelEvent="FINISH_BEACON_FLEET_ELITE"/>
-    	<rebelBeacon event="FLEET_THREAT_LOW" nebulaEvent="NEBULA_LIGHT_FLEET_THREAT_LOW"/>
-    	<event name="MV_TRAVELER" min="1" max="1"/>
-    	<event name="SYLVAN_CHANCE" min="0" max="1"/>
-    	<event name="HARMONY_LINK_DEFAULT" min="1" max="1"/>
-    	<event name="RUINS_ENGI" min="0" max="1"/>
-    	<event name="OUTPOST_ENGI_SPAWNER" min="0" max="1"/>
-    	<event name="STORELIST_ENGI" min="2" max="3"/>
-    	<event name="ITEMS_ENGI_MV" min="3" max="4"/>
-    	<event name="NEUTRAL_ENGI_MV_ZX_SENTIENT_WEAPON" min="4" max="5"/>
-    	<event name="DISTRESS_ENGI_MV" min="1" max="2"/>
-    	<event name="QUESTS_ENGI_MV" min="1" max="1"/>
-    	<event name="HOSTILE_ENGI_MV" min="4" max="6"/>
-    	<event name="PIRACY_LIST" min="0" max="2"/>
-    	<event name="FILLER_LIST" min="5" max="5"/>
-    </sectorDescription>
     <event name="ENTER_ZX_SENTIENT_WEAPONS">
         <text>Somethiong</text>
     </event>

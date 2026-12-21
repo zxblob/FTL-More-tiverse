@@ -140,7 +140,7 @@
 	<firePoint x="38" y="61"/>
 	<mountPoint x="6" y="86"/>
 </weaponAnim>
-<animSheet name="zx_sentient_weapon_basic" w="350" h="455" fw="35" fh="35">people/zx_sentient_weapon_basic_base.png</animSheet>
+<animSheet name="zx_sentient_weapon_basic" w="350" h="455" fw="35" fh="35">img/people/zx_sentient_weapon_base.png</animSheet>
 <animSheet name="zx_sentient_weapon" w="350" h="455" fw="35" fh="35">people/zx_sentient_weapon_base.png</animSheet>
 <anim name="zx_sentient_weapon_walk_down">
 	<sheet>zx_sentient_weapon</sheet>
