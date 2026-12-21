@@ -80,6 +80,9 @@
 			<repair req="16"/>
 			<combat req="7"/>
 		</skills>
+		<deathSounds>
+			<deathSound>engiDeath</deathSound>
+		</deathSounds>
 	</race>
 	<race name="zx_sentient_weapon_elite">
 		<maxHealth>225</maxHealth>
@@ -97,7 +100,7 @@
 		<deathSounds>
 			<deathSound>engiDeath</deathSound>
 		</deathSounds>
-		<fireDamageMultiplier>0.5</fireDamageMultiplier>
+		<fireDamageMultiplier>0.4</fireDamageMultiplier>
 		<resistsMindControl>true</resistsMindControl>
 		<skills>
 			<piloting req="13"/>
@@ -115,26 +118,23 @@
 
 	<mod-append:ship name="PLAYER_SHIP_ZX_SENTIENT_WEAPON" a="true" b="true" c="true" />
 	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON">
-		<hiddenAug>SHIP_AUTO</hiddenAug>
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
 	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_2">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
-		<hiddenAug>SHIP_AUTO</hiddenAug>
 		<crewLimit>10</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
 	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_3">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
-		<hiddenAug>SHIP_AUTO</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
 </mod:findLike>
 
-<!-- <mod:findLike> type="scripts">
+<!-- <mod:findLike type="scripts">
     <mod-append:script>zx_scripts/zx_lua.lua</mod-append:script>
 </mod:findLike>
 -->

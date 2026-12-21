@@ -4,10 +4,10 @@ local is_first_shot = mods.multiverse.is_first_shot
 local userdata_table = mods.multiverse.userdata_table
 
 
-mods.zx.dmgPerXHitsWeapons = {}
-local dmgPerXHitsWeapons = mods.zx.dmgPerXHitsWeapons
-dmgPerXHitsWeapons["MOD_WEAPON_ID"] = { -- this is the weapon you to apply the effect to
-    hitsReq = 2,
+ mods.zx.dmgPerXHitsWeapons = {}
+ local dmgPerXHitsWeapons = mods.zx.dmgPerXHitsWeapons
+ dmgPerXHitsWeapons["MOD_WEAPON_ID"] = { -- this is the weapon you to apply the effect to
+   hitsReq = 2,
     projToSpawn = "MOD_WEAPON_PROJ_ID" -- this is a different weapon, a projectile of which spawns right it the room you have hit `hitsReq` times
 }
 

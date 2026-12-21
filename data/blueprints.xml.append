@@ -165,7 +165,7 @@
 		</shields>
 		<teleporter power="1" room="22" start="false" />
 		<temporal power="1" room="25" start="false" img="room_temporal_5" />
-		<weapons power="2" room="15" start="true" img="room_weapons">
+		<weapons power="3" room="15" start="true" img="room_weapons">
 			<slot>
 				<direction>up</direction>
 				<number>1</number>
@@ -182,7 +182,7 @@
 		<drone name="REPAIR" />
 	</droneList>
 	<health amount="30" />
-	<maxPower amount="7" />
+	<maxPower amount="8" />
 	<crewCount amount="1" class="zx_sentient_weapon" />
 	<crewCount amount="1" class="zx_sentient_weapon" />
 	<crewCount amount="1" class="zx_sentient_weapon" />
@@ -375,7 +375,7 @@
 	<weaponArt>zx_sentient_weapon_loot_missile_3</weaponArt>
 	<iconImage>missile</iconImage>
 </weaponBlueprint>
-<droneBlueprint name="ZX_DRONE_MINELAUNCHER_SW">
+<!-- <droneBlueprint name="ZX_DRONE_MINELAUNCHER_SW">
 	<type>COMBAT</type>
 	<tip>tip_combat</tip>
 	<title>'Sentient' Minelauncher Drone</title>
@@ -387,10 +387,10 @@
 	<speed>15</speed>
 	<cost>50</cost>
 	<bp>3</bp>
-	<droneImage>img/drones/zx_minedrone.png</droneImage>
-	<weaponBlueprint>DRONE_LASER</weaponBlueprint>
+	<droneImage>zx_minedrone</droneImage>
+	<weaponBlueprint>ZX_DRONE_MINE</weaponBlueprint>
 	<rarity>0</rarity>
-	<iconImage>img/drones/zx_minedrone.png</iconImage>
+	<iconImage>zx_minedrone</iconImage>
 </droneBlueprint>
 
 <weaponBlueprint name="ZX_DRONE_MINE" NOLOC="1">
@@ -405,7 +405,9 @@
     <fireChance>1</fireChance>
     <breachChance>1</breachChance>
     <rarity>0</rarity>
-    <image>missile_1</image>
+    <projectiles>
+        <projectile count="3" fake="false">img/projectiles/zx_missile_lite.png</projectile>
+    </projectiles>
     <launchSounds>
         <sound>smallMissile1</sound>
         <sound>smallMissile2</sound>
@@ -423,3 +425,4 @@
     </missSounds>
     <weaponArt>missiles_1</weaponArt>
 </weaponBlueprint>
+-->
