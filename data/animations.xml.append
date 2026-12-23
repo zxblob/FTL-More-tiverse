@@ -392,3 +392,18 @@
 	<firePoint x="19" y="14"/>
 	<mountPoint x="7" y="38"/>
 </weaponAnim>
+<animSheet name="zx_hellfire_1" w="261" h="32" fw="29" fh="32">weapons/zx_hellfire_1_strip9.png</animSheet>
+<weaponAnim name="zx_hellfire_1">
+	<sheet>zx_hellfire_1</sheet>
+	<desc length="9" x="0" y="0"/>
+	<chargedFrame>7</chargedFrame>
+	<fireFrame>8</fireFrame>
+	<firePoint x="15" y="7"/>
+	<mountPoint x="1" y="17"/>
+</weaponAnim>
+<animSheet name="zx_hellfire_1_projectile" w="11" h="30" fw="11" fh="30">weapons/zx_hellfire_1_projectile_strip1.png</animSheet>
+<anim name="zx_hellfire_1_projectile">
+	<sheet>zx_hellfire_1_projectile</sheet>
+	<desc length="1" x="0" y="0"/>
+	<time>1.0</time>
+</anim>
