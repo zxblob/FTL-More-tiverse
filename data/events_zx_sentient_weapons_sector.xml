@@ -90,3 +90,96 @@ Sentient Weapons speak like this :
 
 </FTL>
 
+
+<ship name="SENTIENT_WEAPON_ZX_GUARD" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD">
+        <crew>
+            <crewMember prop="0.8" type="zx_sentient_weapon"/>
+            <crewMember prop="0.2" type="lanius"/>
+        </crew>
+        <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
+    </ship>
+
+<event name="SENTIENT_WEAPON_ZX_GUARD_DESTROY">
+        <text>As the Ship explodes, every Sentient Weapon uploads their Code and power down before their Destruction.</text>
+        <autoReward level="MED">standard</autoReward>
+    </event>
+
+<eventList name="ZX_SW_GUARD_SCRAP_REQUEST">
+    <event>
+        <text>"((Cannot)) fulfill [request]. [Scrap] ((needed)) for own [Efficiency]"</text>
+    </event>
+    <event>
+        <text>The Sentient Weapon seems to be in, what you can only describe as a form of Joy even though the Robot can't express any Emotions.</text>
+        <ship hostile="true"/> 
+        	<choice hidden="true">
+                	<text>Continue...</text>
+                	<event load="COMBAT_CHECK"/>
+            </choice>
+    </event>
+</eventList>
+
+<eventList name="ZX_SW_GUARD_TECHNICIAN">
+    <event>
+        <text>The Guards Sensor turn a Deep Red, even though he is a Robot you notice the Disgust in his "Face".</text>
+    </event>
+    <event>
+        <text>The Guard cuts the Communications and sends multiple Hails to you, you dont understand them but, you guess that their Insults to you. In the mean time the Guard has powered up their weapons.</text>
+        
+    </event>
+</eventList>
+
+
+<event name="zx_sentient_weapon_guard">
+	<text>This Sector is protected by a Sentient Weapon Guard. The Sentient Weapons usuallly don't have Passerbys so they keep their Awareness High in any Case.</text>
+	<ship load="SENTIENT_WEAPON_ZX_GUARD" hostile="false"/>
+	<choice>
+		<text>Ignore the guard.</text>
+		<event>
+			<text>You now have Time to do Something aboard your Ship.</text>
+			<choice>
+				<text>Do something aboard the Ship.</text>
+				<event load="STORAGE_CHECK"/>
+			</choice>
+			<choice>
+				<text>Do nothing.</text>
+				<event/>
+			</choice>
+		</event>
+	</choice>
+	<choice>
+		<text>Request Support.</text>
+		<event>
+			<text>The Sentient Weapon Guard seems hesitant about giving you anything.</text>
+			<choice>
+				<text>Change your Mind and do something aboard the Ship.</text>
+				<event load="STORAGE_CHECK"/>
+			</choice>
+			<choice hidden="true">
+				<text>Explain you need it to hunt down Auto Ships.</text>
+				<event load="ZX_SW_GUARD_SCRAP_REQUEST"/>
+			</choice>
+			<choice req="zx_sentient_weapon" hidden="true">
+				<text>(Sentient Weapon) Let your Sentient Weapon talk to the Guard.</text>
+				<event>
+					<text>After seeing a fellow Sentient Weapon make the Hail to the Guard, his Sensor Light Flashes brigthly in Green, so much so that you have to Turn away from the Screen for a Moment. The Guard sends over Supplies shortly after.</text>
+					<autoReward>Med</autoReward>
+				</event>
+			</choice>
+			<choice req="zx_sentient_weapon_elite" hidden="true">
+				<text>(Sentient Weapon Elite) Let your Elite talk to the Guard.</text>
+				<event>
+					<text>After seeing a fellow Sentient Weapon make the Hail to the Guard, his Sensor Light Flashes brigthly in Green, so much so that you have to Turn away from the Screen for a Moment. The Guard sends over Supplies shortly after.</text>
+					<autoReward></autoReward>
+				</event>
+			</choice>
+		</event>
+	</choice>
+	<choice>
+		<text>Attack the guard.</text>
+		<event/>
+	</choice>
+	<choice req="human_technician">
+		<text>&quot;I request Support for the Betterment of your Robot Kind&quot;</text>
+		<event load="ZX_SW_GUARD_TECHNICIAN"/>
+	</choice>
+</event>

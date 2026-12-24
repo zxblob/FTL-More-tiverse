@@ -23,3 +23,29 @@
 	<aug name="DRONE_SPEED" />
 </shipBlueprint>
 
+
+<shipBlueprint name="MU_ZX_SENTIENT_WEAPON_GUARD" layout="mu_zx_sentient_weapon_guard_a" img="mu_zx_sentient_weapon_guard_a">
+	<class>Sentient Weapon Guard</class>
+	<minSector>1</minSector>
+	<maxSector>8</maxSector>
+	<systemList>
+		<cloaking power="1" max="1" room="8" start="false" />
+		<doors power="1" max="1" room="11" start="false" />
+		<drones power="2" max="8" room="1" start="true" />
+		<engines power="1" max="2" room="10" start="true" />
+		<hacking power="1" max="2" room="4" start="true" />
+		<pilot power="1" max="3" room="0" start="true" />
+		<shields power="2" max="8" room="5" start="true" />
+		<weapons power="2" max="8" room="6" start="true" />
+	</systemList>
+	<weaponSlots>4</weaponSlots>
+	<droneSlots>3</droneSlots>
+	<weaponList missiles="15" count="4" load="LIST_WEAPONS_ROGUE_AI" />
+	<droneList drones="10" count="3" load="LIST_DRONES_ROGUE_AI" />
+	<health amount="12" />
+	<maxPower amount="8" />
+	<crewCount amount="3" max="7" class="zx_sentient_weapon" />
+	<boardingAI>sabotage</boardingAI>
+	<aug name="EX_DRONE_SPEED" />
+</shipBlueprint>
+
