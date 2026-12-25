@@ -1,3 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
 
 <!--
 ///////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -15,7 +17,7 @@ Sentient Weapons speak like this :
 - They Speak like this : [ (important) Noun or Name ] (( (important) verb) )) (adjective)
 -->
 
-<?xml version="1.0" encoding="UTF-8"?>
+
 
 <FTL>
 
@@ -88,7 +90,7 @@ Sentient Weapons speak like this :
         <text>Somethiong</text>
     </event>
 
-</FTL>
+
 
 
 <ship name="SENTIENT_WEAPON_ZX_GUARD" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD">
@@ -110,11 +112,7 @@ Sentient Weapons speak like this :
     </event>
     <event>
         <text>The Sentient Weapon seems to be in, what you can only describe as a form of Joy even though the Robot can't express any Emotions.</text>
-        <ship hostile="true"/> 
-        	<choice hidden="true">
-                	<text>Continue...</text>
-                	<event load="COMBAT_CHECK"/>
-            </choice>
+		<autoReward level="LOW">standard</autoReward>
     </event>
 </eventList>
 
@@ -124,7 +122,11 @@ Sentient Weapons speak like this :
     </event>
     <event>
         <text>The Guard cuts the Communications and sends multiple Hails to you, you dont understand them but, you guess that their Insults to you. In the mean time the Guard has powered up their weapons.</text>
-        
+            <ship hostile="true"/> 
+        	<choice hidden="true">
+                	<text>Continue...</text>
+                	<event load="COMBAT_CHECK"/>
+            </choice>
     </event>
 </eventList>
 
@@ -162,24 +164,32 @@ Sentient Weapons speak like this :
 				<text>(Sentient Weapon) Let your Sentient Weapon talk to the Guard.</text>
 				<event>
 					<text>After seeing a fellow Sentient Weapon make the Hail to the Guard, his Sensor Light Flashes brigthly in Green, so much so that you have to Turn away from the Screen for a Moment. The Guard sends over Supplies shortly after.</text>
-					<autoReward>Med</autoReward>
+					<autoReward level="MED">standard</autoReward>
 				</event>
 			</choice>
 			<choice req="zx_sentient_weapon_elite" hidden="true">
 				<text>(Sentient Weapon Elite) Let your Elite talk to the Guard.</text>
 				<event>
 					<text>After seeing a fellow Sentient Weapon make the Hail to the Guard, his Sensor Light Flashes brigthly in Green, so much so that you have to Turn away from the Screen for a Moment. The Guard sends over Supplies shortly after.</text>
-					<autoReward></autoReward>
+					<autoReward level="HIGH">standard</autoReward>
 				</event>
 			</choice>
 		</event>
 	</choice>
 	<choice>
 		<text>Attack the guard.</text>
-		<event/>
+		<event>
+			<ship hostile="true"/> 
+        	<choice hidden="true">
+                	<text>Continue...</text>
+                	<event load="COMBAT_CHECK"/>
+            </choice>
+		</event>
 	</choice>
 	<choice req="human_technician">
 		<text>&quot;I request Support for the Betterment of your Robot Kind&quot;</text>
 		<event load="ZX_SW_GUARD_TECHNICIAN"/>
 	</choice>
 </event>
+
+</FTL>
