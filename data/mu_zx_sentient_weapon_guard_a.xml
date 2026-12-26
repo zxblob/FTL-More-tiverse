@@ -6,6 +6,11 @@
 	<floor x="201" y="185" />
 	<cloak x="0" y="0" />
 </offsets>
-<weaponMounts />
+<weaponMounts>
+	<mount x="84" y="22" rotate="false" mirror="true" gib="-1" slide="up" />
+	<mount x="318" y="22" rotate="false" mirror="false" gib="-1" slide="up" />
+	<mount x="163" y="52" rotate="false" mirror="true" gib="-1" slide="up" />
+	<mount x="239" y="52" rotate="false" mirror="false" gib="-1" slide="up" />
+</weaponMounts>
 <explosion />
 

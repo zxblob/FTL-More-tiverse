@@ -1,27 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<FTL>
+<blueprintList name = "LIST_WEAPONS_ROGUE_AI"> <!--2:1 projectile to missile weapon ratio-->
+    <name>LASER_BURST_3</name>
+    <name>LASER_BURST_5</name>
+    <name>LASER_HULL_1</name>
+    <name>LASER_HULL_2</name>
+    <name>LASER_LIGHT</name>
+    <name>LASER_LIGHT_2</name>
+    <name>LASER_CHARGE_CHAIN</name>
+    <name>LASER_CHAINGUN_ENEMY</name>
+    <name>LASER_HULL_CHAINGUN</name>
+    <name>LASER_CHARGEGUN</name>
 
-<shipBlueprint name="zx_sentient_weapon_assualt" layout="zx_sentient_weapon_assualt" img="zx_sentient_weapon_assualt">
-	<class id="text_zx_sentient_weapon_assualt_class">Sentient Weapon Assualt</class>
-	<minSector>1</minSector>
-	<maxSector>8</maxSector>
-	<systemList>
-		<clonebay power="1" max="2" room="4" start="true" />
-		<drones power="1" max="5" room="6" start="true" />
-		<engines power="1" max="4" room="5" start="true" />
-		<hacking power="1" max="2" room="3" start="false" />
-		<pilot power="1" max="2" room="0" start="true" />
-		<shields power="1" max="7" room="2" start="true" />
-		<weapons power="1" max="8" room="1" start="true" />
-	</systemList>
-	<weaponSlots>2</weaponSlots>
-	<droneSlots>2</droneSlots>
-	<weaponList missiles="8" count="2" load="LIST_WEAPONS_AUTO" />
-	<droneList drones="8" count="2" load="LIST_DRONES_SEPARATIST" />
-	<health amount="10" />
-	<maxPower amount="10" />
-	<boardingAI>sabotage</boardingAI>
-	<aug name="DRONE_SPEED" />
-</shipBlueprint>
+    <name>MISSILES_3_ENEMY</name>
+    <name>MISSILES_FIRE_ENEMY</name>
+    <name>MISSILES_BIO_ENEMY</name>
+    <name>MISSILES_STUN_ENEMY</name>
+    <name>MINELAUNCHER_1</name>
+</blueprintList>
+
+<blueprintList name="LIST_WEAPONS_ROGUE_AI_ELITE"> <!--2:1 projectile to missile weapon ratio-->
+    <name>LASER_BURST_3</name>
+    <name>LASER_BURST_5</name>
+    <name>LASER_HULL_1</name>
+    <name>LASER_HULL_2</name>
+    <name>LASER_LIGHT</name>
+    <name>LASER_LIGHT_2</name>
+    <name>LASER_CHARGE_CHAIN</name>
+    <name>LASER_CHAINGUN_ENEMY</name>
+    <name>LASER_HULL_CHAINGUN</name>
+    <name>LASER_CHAINGUN_2</name>
+    <name>LASER_CHARGEGUN_2</name>
+    <name>LASER_CHARGEGUN_3</name>
+
+    <name>MISSILES_4_ENEMY</name>
+    <name>MISSILES_FIRE_ENEMY</name>
+    <name>MISSILES_BIO_ENEMY</name>
+    <name>MISSILES_BURST_2_ENEMY</name>
+    <name>MINELAUNCHER_BREACH</name>
+    <name>MINELAUNCHER_2</name>
+</blueprintList>
+
+<blueprintList name="LIST_DRONES_ROGUE_AI">
+    <name>BATTLETOG_BOARDER</name>
+    <name>BOARDER_ION</name>
+    <name>DEFENSE_1_ENEMY</name>
+    <name>REPAIR</name>
+</blueprintList>
+
+<blueprintList name="LIST_DRONES_ROGUE_AI_ELITE">
+    <name>BATTLETOG_BOARDER</name>
+    <name>BATTLETOG2_BOARDER</name>
+    <name>BOARDER_ION</name>
+    <name>DEFENSE_1_ENEMY</name>
+    <name>RECON_BOARDER</name>
+    <name>REPAIR</name>
+</blueprintList>
 
 
 <shipBlueprint name="MU_ZX_SENTIENT_WEAPON_GUARD" layout="mu_zx_sentient_weapon_guard_a" img="mu_zx_sentient_weapon_guard_a">
@@ -48,4 +82,7 @@
 	<boardingAI>sabotage</boardingAI>
 	<aug name="EX_DRONE_SPEED" />
 </shipBlueprint>
+
+
+</FTL>
 
