@@ -22,7 +22,7 @@ Sentient Weapons speak like this :
 <FTL>
 
     <event name="Lanius_Sentient_Weapon_Relations">
-        <text>"This beacon is bereft of all but the most minimal material needed for it to function jump point. Even the tiny bits of junk and refuse that maintenance crews tend to leave over time have apparently been scrapped. Some dozen kilometers away, a Lanius ship is at a standstill. If its crew have noticed you, then they have not decided to acknowlege your arrival in any way."</text>
+        <text>This beacon is bereft of all but the most minimal material needed for it to function as a jump point. Even the tiny bits of junk and refuse that maintenance crews tend to leave over time have apparently been scrapped. Some dozen kilometers away, a Lanius ship is at a standstill. If its crew have noticed you, then they have not decided to acknowlege your arrival in any way.</text>
         <choice>
             <text>Approach the Lanius.</text>
             <event load="Lanius_Sentient_Weapon_Relations_Approach"/>
@@ -117,10 +117,10 @@ Sentient Weapons speak like this :
 
 <eventList name="ZX_SW_GUARD_TECHNICIAN">
     <event>
-        <text>The Guards Sensor turn a Deep Red, even though he is a Robot you notice the Disgust in his "Face".</text> <!-- Mephisto's Suggested Rewrite: The guard's posture shifts as the emotion indicator light on the sensor suite where most species would have a face switches to a deep red. If it were a person, its body language would suggest it to be viscerally repulsed.-->
+        <text>The guard's posture shifts as the emotion indicator light on the sensor suite where most species would have a face switches to a deep red. If it were a person, its body language would suggest it to be viscerally repulsed.</text> <!-- Mephisto's Suggested Rewrite: -->
     </event>
     <event>
-        <text>The Guard cuts the Communications and sends multiple Hails to you, you dont understand them but, you guess that their Insults to you. In the mean time the Guard has powered up their weapons.</text> <!--Mephisto's Suggested Rewrite: The guard ship terminates the call and begins to send small code packets one after another, up to ten a second until you block it. None of them seem to contain any malware, but the snippets that you have time to parse indicate the packets to mostly be condensed blocks of insults and slurs. Before you can verify that theory, a warning goes off on your dashboard. The guard is charging its weapons!-->
+        <text>The guard ship terminates the call and begins to send small code packets one after another, up to ten a second until you block it. None of them seem to contain any malware, but the snippets that you have time to parse indicate the packets to mostly be condensed blocks of insults and slurs. Before you can verify that theory, a warning goes off on your dashboard. The guard is charging its weapons!--></text> <!--Mephisto's Suggested Rewrite: -->
             <ship hostile="true"/> 
         	<choice hidden="true">
                 	<text>Continue...</text>
@@ -173,6 +173,10 @@ Sentient Weapons speak like this :
 					<autoReward level="HIGH">standard</autoReward>
 				</event>
 			</choice>
+			<choice req="human_technician">
+				<text>&quot;I request Support for the Betterment of your Robot Kind&quot;</text>
+				<event load="ZX_SW_GUARD_TECHNICIAN"/>
+			</choice>
 		</event>
 	</choice>
 	<choice>
@@ -185,10 +189,44 @@ Sentient Weapons speak like this :
             </choice>
 		</event>
 	</choice>
-	<choice req="human_technician">
-		<text>&quot;I request Support for the Betterment of your Robot Kind&quot;</text>
-		<event load="ZX_SW_GUARD_TECHNICIAN"/>
-	</choice>
+</event>
+
+
+<ship name="SENTIENT_WEAPON_ZX_GUARD_ELITE" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD_ELITE">
+        <crew>
+            <crewMember prop="0.8" type="zx_sentient_weapon_elite"/>
+            <crewMember prop="0.2" type="lanius_welder"/>
+        </crew>
+        <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
+    </ship>
+
+<event name="ELITE_TEST">
+        <text>youre a bitch</text>
+        <ship load="SENTIENT_WEAPON_ZX_GUARD_ELITE" hostile="true"/>
+</event>
+
+
+
+<ship name="SENTIENT_WEAPON_ZX_TRANSPORT" auto_blueprint="MU_ZX_SENTIENT_WEAPON_TRANSPORT">
+        <crew>
+            <crewMember prop="0.8" type="zx_sentient_weapon"/>
+            <crewMember prop="0.2" type="lanius"/>
+        </crew>
+        <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
+    </ship>
+
+<event name="TRANSPORT_TEST">
+        <ship load="SENTIENT_WEAPON_ZX_TRANSPORT" hostile="false"/>
+        <choice>
+            <text>Hand over your shit bitch</text>
+            <event>
+                <ship hostile="true"/>
+            </event>           
+        </choice>
+       <choice>
+           <text>Im a pussy imma flee</text>
+           <event/>
+       </choice>
 </event>
 
 <!-- Events to add: SWs trying to convert their weapons to mining gear in order to get FTL fuel from asteroids
