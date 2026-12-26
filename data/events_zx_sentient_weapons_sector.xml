@@ -22,8 +22,7 @@ Sentient Weapons speak like this :
 <FTL>
 
     <event name="Lanius_Sentient_Weapon_Relations">
-        <text>You find yourself in a Beacon scrapped of all Resources, not just valuable ones but any worthless junk as well.
-        You see a Lanius Ship in the distance. It hasn't noticed you yet.</text>
+        <text>"This beacon is bereft of all but the most minimal material needed for it to function jump point. Even the tiny bits of junk and refuse that maintenance crews tend to leave over time have apparently been scrapped. Some dozen kilometers away, a Lanius ship is at a standstill. If its crew have noticed you, then they have not decided to acknowlege your arrival in any way."</text>
         <choice>
             <text>Approach the Lanius.</text>
             <event load="Lanius_Sentient_Weapon_Relations_Approach"/>
@@ -35,7 +34,7 @@ Sentient Weapons speak like this :
     </event>
 
     <event name="Lanius_Sentient_Weapon_Relations_Ship_Destroy">
-        <text>The Lanius sends a last communication: "Federation Superior"</text>
+        <text>The Lanius sends a last communication: "Federation Superior"</text> 
         <autoReward level="LOW">standard</autoReward>
     </event>
 
@@ -54,7 +53,7 @@ Sentient Weapons speak like this :
             <text>Try to communicate with the Lanius.</text>
             <event>
                 <text>Surprisingly the Lanius responds instantly: "Federation destroy Auto Ships, Lanius eat, Federation Friend. Sentient Weapon destroy Auto Ships, Lanius eat, Sentient Weapons Friend. Sentient Weapons welcome. Federation Sentient Weapon most welcome."</text>
-                <choice>
+                <choice hidden="true">
                     <text>Request aid to help destroy more Auto Ships.</text>
                     <event>
                         <text>"Yes, Yes, Yes. Must eat. Auto Ship Favorite Meal. Federation Name 'Delicacy'"</text>
@@ -62,7 +61,7 @@ Sentient Weapons speak like this :
                     </event>
                 </choice>
                 <choice req="zx_sentient_weapon_basic" hidden="true">
-                    <text>(Sentient Weapon) "[Friend] of [Lanius] onboard of [Federation Vessel], ((request)) [Aid] for further [Auto Ship] destruction."</text>
+                    <text>(Sentient Weapon) "[Friend] of [Lanius] onboard [Federation Vessel], ((request)) [Aid] for further [Inferior Rebel Constructs] destruction."</text><!--Mephisto's Suggestion: Change "onboard of" to "onboard" and "further [Auto Ship] destruction" to "further destruction of [Inferior Constructs]"-->
                     <event>
                         <text>"Friend of Swarm welcome always. Friend destroy many Auto Ships, Lanius never Hungry anymore."</text>
                         <autoReward level="HIGH">standard</autoReward>
@@ -71,7 +70,7 @@ Sentient Weapons speak like this :
                 <choice>
                     <text>Tell the Lanius that the Federation also has Auto Ships.</text>
                     <event>
-                        <text>"Sentient Weapon say all Auto Ships Inferior to Sentient Weapon. Federation must be inferior." They power up their weapons.</text>
+                        <text>The Lanius, in not so few words and with numerous translation errors, explain that any Auto-Ships and makers thereof are inferior enemies of their new allies and thus both valid and mandatory military targets. Accordingly, they've begun to charge their weapons. You'd be wise do the same.</text> <!-- Mephisto's Suggested Text Replacement: The Lanius, in not so few words and with numerous translation errors, explain that any Auto-Ships and makers thereof are inferior enemies of their new allies and thus both valid and mandatory military targets. Accordingly, they've begun to charge their weapons. You'd be wise do the same.-->
                         <ship hostile="true"/>
                     </event>
                 </choice>
@@ -118,10 +117,10 @@ Sentient Weapons speak like this :
 
 <eventList name="ZX_SW_GUARD_TECHNICIAN">
     <event>
-        <text>The Guards Sensor turn a Deep Red, even though he is a Robot you notice the Disgust in his "Face".</text>
+        <text>The Guards Sensor turn a Deep Red, even though he is a Robot you notice the Disgust in his "Face".</text> <!-- Mephisto's Suggested Rewrite: The guard's posture shifts as the emotion indicator light on the sensor suite where most species would have a face switches to a deep red. If it were a person, its body language would suggest it to be viscerally repulsed.-->
     </event>
     <event>
-        <text>The Guard cuts the Communications and sends multiple Hails to you, you dont understand them but, you guess that their Insults to you. In the mean time the Guard has powered up their weapons.</text>
+        <text>The Guard cuts the Communications and sends multiple Hails to you, you dont understand them but, you guess that their Insults to you. In the mean time the Guard has powered up their weapons.</text> <!--Mephisto's Suggested Rewrite: The guard ship terminates the call and begins to send small code packets one after another, up to ten a second until you block it. None of them seem to contain any malware, but the snippets that you have time to parse indicate the packets to mostly be condensed blocks of insults and slurs. Before you can verify that theory, a warning goes off on your dashboard. The guard is charging its weapons!-->
             <ship hostile="true"/> 
         	<choice hidden="true">
                 	<text>Continue...</text>
@@ -132,7 +131,7 @@ Sentient Weapons speak like this :
 
 
 <event name="zx_sentient_weapon_guard">
-	<text>This Sector is protected by a Sentient Weapon Guard. The Sentient Weapons usuallly don't have Passerbys so they keep their Awareness High in any Case.</text>
+	<text>This Sector is protected by a Sentient Weapon Guard. The Sentient Weapons usuallly don't have Passerbys so they keep their Awareness High in any Case.</text> <!--Mephisto's Suggested Rewrite: As an extremely new faction in the galactic political landscape with few to no diplomatic connections yet, the Sentient Weapons seldom recieve tourists or friendly visitors and frequently must defend their recently claimed sectors from pirate and Rebel incursions along with occasional Engi strike forces. As such, your ship recieves no welome hail and you can expect to be treated with suspicion here- but despite common fears about vengeful AIs, they do not seem particularly antagonistic to organic life.-->
 	<ship load="SENTIENT_WEAPON_ZX_GUARD" hostile="false"/>
 	<choice>
 		<text>Ignore the guard.</text>
@@ -163,7 +162,7 @@ Sentient Weapons speak like this :
 			<choice req="zx_sentient_weapon" hidden="true">
 				<text>(Sentient Weapon) Let your Sentient Weapon talk to the Guard.</text>
 				<event>
-					<text>After seeing a fellow Sentient Weapon make the Hail to the Guard, his Sensor Light Flashes brigthly in Green, so much so that you have to Turn away from the Screen for a Moment. The Guard sends over Supplies shortly after.</text>
+					<text>After seeing a fellow Sentient Weapon make the Hail to the Guard, his Sensor Light Flashes brigthly in Green, so much so that you have to Turn away from the Screen for a Moment. The Guard sends over Supplies shortly after.</text> <!-- Nitpick by Mephisto: only capitalise proper nouns when writing as the narrator-->
 					<autoReward level="MED">standard</autoReward>
 				</event>
 			</choice>
@@ -192,4 +191,19 @@ Sentient Weapons speak like this :
 	</choice>
 </event>
 
+<!-- Events to add: SWs trying to convert their weapons to mining gear in order to get FTL fuel from asteroids
+group of SWs forcing a fleeing autoship to hide near a star to charge FTL
+Engi elite attacking a planetside factory under construction by the SWs
+Sentient Weapon ship attacking player
+Engi Separatist attempting to join the SWs
+SW store w/offer to buy drones & missiles from player
+Rebel fighting a SW
+Vagabonds negotiating to buy a wrecked autoship from SWs
+SW hunting down pirates and looking for A55
+smuggler hiding from SW
+WIP SW dyson swarm at a sun [transport], guarded by an elite and with high rep the player can buy the loot item
+SW research station orbiting a planet with equinoids
+SW construction facility guarded by an elite-->
+
 </FTL>
+
