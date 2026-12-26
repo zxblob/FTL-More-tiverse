@@ -60,7 +60,7 @@ Sentient Weapons speak like this :
                         <autoReward level="LOW">standard</autoReward>
                     </event>
                 </choice>
-                <choice req="zx_sentient_weapon_basic" hidden="true">
+                <choice req="zx_sentient_weapon" hidden="true">
                     <text>(Sentient Weapon) "[Friend] of [Lanius] onboard [Federation Vessel], ((request)) [Aid] for further [Inferior Rebel Constructs] destruction."</text><!--Mephisto's Suggestion: Change "onboard of" to "onboard" and "further [Auto Ship] destruction" to "further destruction of [Inferior Constructs]"-->
                     <event>
                         <text>"Friend of Swarm welcome always. Friend destroy many Auto Ships, Lanius never Hungry anymore."</text>
