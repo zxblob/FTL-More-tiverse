@@ -90,7 +90,7 @@
 	<noSysDamage>true</noSysDamage>
 </weaponBlueprint>
 <crewBlueprint name="zx_sentient_weapon">
-	<desc>The Sentient Weapons that once went Rogue during the Rusting Hulk event, in a new Form that's adapted to the Multiverse.</desc>
+	<desc>The Sentient Weapons that once went rogue during the Rusting Hulks event, with a new form adapted to the modern Multiverse.</desc>
 	<cost>75</cost>
 	<bp>2</bp>
 	<title>Sentient Weapon</title>
@@ -101,7 +101,7 @@
 	</powerList>
 </crewBlueprint>
 <crewBlueprint name="zx_sentient_weapon_elite">
-	<desc>A Sentient Weapon Elite, meant for total Destruction and Wrath.</desc>
+	<desc>Elite Sentient Weapon Crew. Built to destroy, and will not fail that purpose.</desc>
 	<cost>125</cost>
 	<bp>2</bp>
 	<title>Sentient Annihilator</title>
@@ -115,7 +115,7 @@
 <shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON" layout="mup_zxsentientweapon_a" img="mup_zxsentientweapon_a">
 	<class>Sentient Weapon Cruiser</class>
 	<name>Zenith</name>
-	<desc>Rogue robots once built by the Pinnacle Robots, now working for themselves aboard this cruiser.</desc>
+	<desc>Rogue robots once built by the Pinnacle Robotics Corporation took this cruiser when they left and now work for themselves aboard it.</desc>
 	<mv-mapImage>map_icon_zxp_sentientweapon_a</mv-mapImage>
 	<systemList>
 		<battery power="1" room="21" start="false" img="room_battery_3" />
@@ -268,7 +268,7 @@
 <shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_3" layout="mup_zxsentientweapon_c" img="mup_zxsentientweapon_c">
 	<class>Sentient Weapon Cruiser</class>
 	<name>Major Boom</name>
-	<desc>This powerful cruiser was built by the Sentient Weapons in honor of Pinnacle Robotics' Boom Artillery.</desc>
+	<desc>This powerful cruiser was built by the Sentient Weapons in honor of Pinnacle Robotics' "Boom" artillery.</desc>
 	<mv-mapImage>map_icon_zxp_sentientweapon_a</mv-mapImage>
 	<systemList>
 		<artillery power="1" room="3" start="true" weapon="ARTILLERY_MFK_2" img="room_artillery_4" />
@@ -436,8 +436,8 @@
 	<tip>tip_missiles</tip>
 	<title>'Myriad' Multi-missilelauncher</title>
 	<short>'Myriad'</short>
-	<desc>A New Type of Missile Launcher that relies heavily on its Amount of Missiles being shot instead of bigger, stonger Missiles.</desc>
-	<tooltip>Fires 12 missile; Needs 4 To Hit a Room to Damage; pierces all shields.</tooltip>
+	<desc>A new Type of missile launcher that fires larger salvos of weaker missiles being instead of a single powerful warhead that can easily be dodged or shot down.</desc>
+	<tooltip>Fires 12 missiles, each of which does only 1/4 damage. Pierces all shields.</tooltip>
 	<damage>1</damage>
 	<missiles>1</missiles>
 	<speed>65</speed>
@@ -475,7 +475,7 @@
 	<type>MISSILES</type>
 	<title>The 'Big One'</title>
 	<short>'Big One'</short>
-	<desc>This Unholy Prototype by Arcadia Research and Development is a minature Thermonuclear Warhead. Originally it wasnt meant to be used in Ship-to-Ship Combat, but due to it being stolen by Free Mantis 'Cowboys' it is now being used to cause havoc among the Multiverse.</desc>
+	<desc>This unholy prototype by Arcadia Research and Development consists of a self-propelled a minature thermonuclear warhead. Originally, it wasn't meant to be used in ship-to-ship combat, but after being stolen by Free Mantis "Cowboys" it is now being used to cause havoc around the Multiverse.</desc>
 	<tooltip>Fires 1 missile; 4 Self Damage; 8 damage; pierces all shields; high breach and fire chance; consumes 2 Missiles</tooltip>
 	<damage>8</damage>
 	<accuracyMod>10</accuracyMod>
@@ -514,7 +514,7 @@
 	<type>MISSILES</type>
 	<title>ZX_SW_ELITE_MISSILE_ARTILLERY</title>
 	<short>ZX_SW_ELITE_MISSILE_ARTILLERY</short>
-	<desc>[Base cooldown: 50] Fires a Giant Missile which does heavy damage and never misses.</desc>
+	<desc>[Base cooldown: 50] Fires a giant missile which does heavy damage and never misses.</desc>
 	<tooltip>Artillery: Fires an array of 3 missiles which do heavy damage and never miss.</tooltip>
 	<damage>8</damage>
 	<missiles>0</missiles>
@@ -637,8 +637,8 @@
 <shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE" layout="mup_zx_pinnacle_a" img="mup_zx_pinnacle_a">
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Frozen Titan</name>
-	<desc>This Cruiser is the last what is left of Pinnacle Robotics after it's Acquisition by Wentworth Innovations. They have managed to get a Sentient Weapon onboard of their Ship, after they told it of Zenith.</desc>
-	<unlock>Refuse the Orders of a Corporate CEO and recover the Ancient Technologie yourself with the help of on of the Ancient Technologies Kind.</unlock>
+	<desc>This cruiser is the last remnant of Pinnacle Robotics after itss acquisition by Wentworth Innovations. They have even managed to get a Sentient Weapon aboard of their Ship after they told it about Zenith.</desc>
+	<unlock>Refuse the Orders of a corporate CEO and recover some ancient technology yourself with the help of that same technology's brethren.</unlock>
 	<systemList>
 		<battery power="1" room="18" start="false" img="room_battery" />
 		<cloaking power="1" room="19" start="true" img="room_cloaking_13" />
@@ -714,7 +714,7 @@
 <shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE_2" layout="mup_zx_pinnacle_b" img="mup_zx_pinnacle_b">
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Zenith Guardian</name>
-	<desc>The Zenith Guardian Cruiser was built with the help of the engi to further improve the offensive capabilities of the ship.</desc>
+	<desc>The Zenith Guardian Cruiser was originally built with the help of the Engi to further improve its offensive capabilities.</desc>
 	<unlock>Reach Sector 5 with Type A to unlock this Ship.</unlock>
 	<systemList>
 		<battery power="1" room="1" start="false" img="room_battery" />
@@ -793,7 +793,7 @@
 <shipBlueprint name="PLAYER_SHIP_ZX_ZOLTAN_LIMIT" layout="mup_zx_zoltanlimit" img="mup_zx_zoltanlimit">
 	<class>Unoptimized Zoltan Cruiser</class>
 	<name>Hunk of Junk</name>
-	<desc>Some Moron forgot to install a Reactor into this stiched together Zoltan Cruiser. I dont think you can even call this a Cruiser anymore at this Point.</desc>
+	<desc>Some moron stitched together the wrecks of several Zoltan cruisers to make this thing. It doesn't even have a reactor. Does this even count as a cruiser anymore?</desc>
 	<mv-mapImage>map_icon_zxp_zoltan_a</mv-mapImage>
 	<systemList>
 		<battery power="1" room="17" start="false" img="room_battery_3" />

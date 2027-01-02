@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <FTL>
-<blueprintList name = "LIST_WEAPONS_ROGUE_AI"> <!--2:1 projectile to missile weapon ratio-->
+<blueprintList name = "LIST_WEAPONS_ROGUE_AI"> <!--2:1 projectile to missile weapon ratio, plus a couple pinpoints-->
     <name>LASER_BURST_3</name>
     <name>LASER_BURST_5</name>
     <name>LASER_HULL_1</name>
@@ -12,6 +12,9 @@
     <name>LASER_HULL_CHAINGUN</name>
     <name>LASER_CHARGEGUN</name>
 
+	<name>FOCUS_1</name>
+	<name>FOCUS_2</name>
+
     <name>MISSILES_3_ENEMY</name>
     <name>MISSILES_FIRE_ENEMY</name>
     <name>MISSILES_BIO_ENEMY</name>
@@ -19,7 +22,7 @@
     <name>MINELAUNCHER_1</name>
 </blueprintList>
 
-<blueprintList name="LIST_WEAPONS_ROGUE_AI_ELITE"> <!--2:1 projectile to missile weapon ratio-->
+<blueprintList name="LIST_WEAPONS_ROGUE_AI_ELITE"> <!--2:1 projectile to missile weapon ratio, plus a couple pinpoints-->
     <name>LASER_BURST_3</name>
     <name>LASER_BURST_5</name>
     <name>LASER_HULL_1</name>
@@ -32,6 +35,9 @@
     <name>LASER_CHAINGUN_2</name>
     <name>LASER_CHARGEGUN_2</name>
     <name>LASER_CHARGEGUN_3</name>
+
+	<name>FOCUS_2</name>
+	<name>FOCUS_3</name>
 
     <name>MISSILES_4_ENEMY</name>
     <name>MISSILES_FIRE_ENEMY</name>
