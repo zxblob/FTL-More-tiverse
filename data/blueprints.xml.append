@@ -853,9 +853,9 @@
 	<droneList drones="16" count="2">
 		<drone name="DRONE_SHIELD_POWERLESS" />
 	</droneList>
-	<health amount="30" />
+	<health amount="15" />
 	<maxPower amount="0" />
-	<crewCount amount="1" class="zoltan_monk" />
+	<crewCount amount="1" class="zoltan_monk" name=""/>
 	<crewCount amount="1" class="zoltan_devotee" />
 	<crewCount amount="1" class="zoltan" />
 	<crewCount amount="1" class="zoltan" />
