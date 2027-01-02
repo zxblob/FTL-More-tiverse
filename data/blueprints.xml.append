@@ -397,21 +397,25 @@
 </droneBlueprint>
 
 
-<weaponBlueprint name="ZX_DRONE_MINE" NOLOC="1">
-    <type>MINELAUNCHER</type>
+<weaponBlueprint name="ZX_DRONE_MINE">
+    <type>BURST</type>
     <title>Drone Minelauncher</title>
     <short>M. 0</short>
     <short>STUPID MISSILES</short>
     <desc>This should never appear in the store: BUG</desc>
+    <drone_targetable>1</drone_targetable>
+    <radius>45</radius>
     <damage>1</damage>
+    <noSysDamage>true</noSysDamage>
     <shots>1</shots>
     <sp>5</sp>
     <fireChance>1</fireChance>
     <breachChance>1</breachChance>
     <cooldown>1</cooldown>
+    <speed>15</speed>
     <rarity>0</rarity>
     <projectiles>
-        <projectile count="3" fake="false">mines/zx_mine_minedrone.png</projectile>
+        <projectile count="3" fake="false">zx_mine_minedrone</projectile>
     </projectiles>
     <launchSounds>
         <sound>smallMissile1</sound>
