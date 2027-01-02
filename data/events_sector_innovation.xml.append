@@ -2,7 +2,7 @@
 	<mod:findLike type="choice" limit="1">        
 		<mod:findLike type="event" limit="1">     
 			<mod-append:choice hidden="true" req="LIST_ZX_SENTIENT_WEAPONS_CREW">
-				<text>(Sentient Weapon) Try to communicate with the Robots.</text>
+				<text>(Sentient Weapon) Try to communicate with the robots.</text>
 				<event load="ZX_PINNACLE_STEAL"/>
 			</mod-append:choice>
 		</mod:findLike>
