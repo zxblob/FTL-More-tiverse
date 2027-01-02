@@ -1,5 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <FTL>
-<imageList name="BACK_SECTOR_ZX_SENTIENT_WEAPONS">
-	<img w="1280" h="720">stars_sectors/sw_bg.png</img>
+<imageList name="BACK_SECTOR_ZX_SENTIENTWEAPON">
+	<img w="1280" h="720">stars_sectors/sentientweapon_bg.png</img>
 </imageList>
 </FTL>

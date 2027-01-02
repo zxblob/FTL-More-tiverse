@@ -1,6 +1,9 @@
-<mod:findName type ="event" name="ATLAS_MENU">
-	<mod-append:choice hidden="true" req="SEC SECTOR_ZX_SENTIENTWEAPON" blue = "false">
-	<text>Proceed to the Sentient Weapon Sector</text>
-	<event load="SENTIENT_WEAPONS_WARP"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
+<mod:findName type="event" name="ATLAS_MENU">
+	<mod-append:choice hidden="true" req="SEC SECTOR_ZX_SENTIENTWEAPON" blue="false">
+		<text>Proceed to the Sentient Weapon Sector</text>
+		<event load="ZX_SENTIENTWEAPON_WARP"/>
 	</mod-append:choice>
 </mod:findName>
+</FTL>

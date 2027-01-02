@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE_3" layout="mup_zx_pinnacle_c" img="mup_zx_pinnacle_c">
+<FTL>
+<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE_3" layout="zxp_pinnacle_c" img="zxp_pinnacle_c">
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Cataclysm</name>
-	<desc>After the Arcadia Corporation stole the blueprints for these ships, it tried building its own model, but forgot to add the cloaking system, which means this model won't be able to support this system in the future and has to rely on drones.</desc>
+	<desc>After the Arcadia Corporation stole the blueprints for the Pinnacle cruisers, they tried building their own model, but forgot to add a cloaking system, meaning this model is unable to install cloaking and has to rely on an Arcadian OmniDrone for protection instead.</desc>
 	<systemList>
 		<battery power="1" room="14" start="false" img="room_battery_18" />
 		<clonebay power="1" room="16" start="false">
@@ -75,4 +75,4 @@
 	<crewCount amount="1" class="human_engineer" />
 	<crewCount amount="1" class="engi" />
 </shipBlueprint>
-
+</FTL>

@@ -1,21 +1,24 @@
-<event name="MORALITY_UPDATE_SW">
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
+<event name="MORALITY_UPDATE_ZX_SENTIENTWEAPON">
 	<text>[NOTORIETY INCREASED - SENTIENT WEAPONS]
 	Your actions here, justified or otherwise, will not reflect well in the eyes of the Sentient Weapons. Continuously perform actions like this and you might start to see negative reactions from the Sentient Weapons and their allies.</text>
-	<variable name="rep_sw" op="add" val="1"/>
+	<variable name="rep_zx_sentientweapon" op="add" val="1"/>
 </event>
 
-<event name="MORALITY_UPDATE_SW_FIGHT">
+<event name="MORALITY_UPDATE_ZX_SENTIENTWEAPON_FIGHT">
 	<text>[NOTORIETY INCREASED - SENTIENT WEAPONS]
 	Your actions here, justified or otherwise, will not reflect well in the eyes of the Sentient Weapons. Continuously perform actions like this and you might start to see negative reactions from the Sentient Weapons and their allies.</text>
-	<variable name="rep_sw" op="add" val="1"/>
+	<variable name="rep_zx_sentientweapon" op="add" val="1"/>
 	<choice hidden="true">
 		<text>Continue...</text>
 		<event load="COMBAT_CHECK"/>
 	</choice>
 </event>
 
-<event name="MORALITY_REMOVE_SW">
+<event name="MORALITY_REMOVE_ZX_SENTIENTWEAPON">
 	<text>[NOTORIETY DECREASED - SENTIENT WEAPONS]
 	You have done a good deed according to the calculations of the Sentient Weapons. If you've gained notoriety from other actions in the past, you're more likely to be forgiven for them.</text>
-	<variable name="rep_sw" op="add" val="-1"/>
+	<variable name="rep_zx_sentientweapon" op="add" val="-1"/>
 </event>
+</FTL>

@@ -1,11 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
 <!-- <animSheet name="francis_zx_proj" w="27" h="24" fw="27" fh="24">people/unique_zx_francis_base.png</animSheet>
 <anim name="francis_zx_proj">
 	<sheet>francis_zx_proj</sheet>
 	<desc length="1" x="0" y="0"/>
 	<time>1.0</time>
 </anim>
-
-
 <animSheet name="unique_zx_francis" w="350" h="490" fw="35" fh="35">/img/people/unique_zx_francis_base.png</animSheet>
 <anim name="unique_zx_francis_clone">
 	<sheet>unique_zx_francis</sheet>
@@ -128,9 +128,6 @@
 	<time>1</time>
 </anim> -->
 
-
-
-
 <animSheet name="zx_beam_yuri" w="441" h="144" fw="63" fh="144">weapons/zx_beam_yuri_strip7.png</animSheet>
 <weaponAnim name="zx_beam_yuri">
 	<sheet>zx_beam_yuri</sheet>
@@ -140,258 +137,262 @@
 	<firePoint x="38" y="61"/>
 	<mountPoint x="6" y="86"/>
 </weaponAnim>
-<animSheet name="zx_sentient_weapon_basic" w="350" h="455" fw="35" fh="35">img/people/zx_sentient_weapon_base.png</animSheet>
-<animSheet name="zx_sentient_weapon" w="350" h="455" fw="35" fh="35">people/zx_sentient_weapon_base.png</animSheet>
-<anim name="zx_sentient_weapon_walk_down">
-	<sheet>zx_sentient_weapon</sheet>
+
+<animSheet name="zx_sentientweapon_basic" w="350" h="455" fw="35" fh="35">img/people/zx_sentientweapon_base.png</animSheet>
+<animSheet name="zx_sentientweapon" w="350" h="455" fw="35" fh="35">people/zx_sentientweapon_base.png</animSheet>
+<anim name="zx_sentientweapon_walk_down">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="0" y="12"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_walk_right">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_walk_right">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="4" y="12"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_walk_up">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_walk_up">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="0" y="11"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_walk_left">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_walk_left">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="4" y="11"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_shoot_down">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_shoot_down">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="0" y="10"/>
 	<time>0.1</time>
 </anim>
-<anim name="zx_sentient_weapon_shoot_up">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_shoot_up">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="0" y="9"/>
 	<time>0.1</time>
 </anim>
-<anim name="zx_sentient_weapon_punch_down">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_punch_down">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="6" x="0" y="6"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_punch_up">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_punch_up">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="6" x="3" y="1"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_fire_down">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_fire_down">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="10" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_type_down">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_type_down">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="4" y="4"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_type_up">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_type_up">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="0" y="4"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_type_right">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_type_right">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="0" y="5"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_type_left">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_type_left">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="4" y="5"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_repair">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_repair">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="8" x="0" y="7"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_teleport">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_teleport">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="9" x="0" y="3"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_clone">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_clone">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="6" x="0" y="2"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_death_right">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_death_right">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="7" x="3" y="0"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_death_left">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_death_left">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="7" x="3" y="0"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_fire_right">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_fire_right">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="10" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_fire_up">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_fire_up">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="10" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_fire_left">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_fire_left">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="10" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_portrait">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_portrait">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="1" x="0" y="0"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_shoot_right">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_shoot_right">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="4" y="10"/>
 	<time>0.1</time>
 </anim>
-<anim name="zx_sentient_weapon_shoot_left">
-	<sheet>zx_sentient_weapon</sheet>
+<anim name="zx_sentientweapon_shoot_left">
+	<sheet>zx_sentientweapon</sheet>
 	<desc length="4" x="4" y="9"/>
 	<time>0.1</time>
 </anim>
-<animSheet name="zx_sentient_weapon_elite" w="350" h="455" fw="35" fh="35">people/zx_sentient_weapon_elite_base.png</animSheet>
-<anim name="zx_sentient_weapon_elite_walk_down">
-	<sheet>zx_sentient_weapon_elite</sheet>
+
+<animSheet name="zx_sentientweapon_elite" w="350" h="455" fw="35" fh="35">people/zx_sentientweapon_elite_base.png</animSheet>
+<anim name="zx_sentientweapon_elite_walk_down">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="0" y="12"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_walk_right">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_walk_right">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="4" y="12"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_walk_up">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_walk_up">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="0" y="11"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_shoot_down">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_shoot_down">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="0" y="10"/>
 	<time>0.75</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_shoot_right">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_shoot_right">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="4" y="10"/>
 	<time>0.75</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_shoot_left">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_shoot_left">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="4" y="9"/>
 	<time>0.75</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_punch_down">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_punch_down">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="0" y="6"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_punch_up">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_punch_up">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="3" y="1"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_fire_down">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_fire_down">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_fire_right">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_fire_right">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_fire_up">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_fire_up">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_fire_left">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_fire_left">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="0" y="8"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_shoot_up">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_shoot_up">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="0" y="9"/>
 	<time>0.75</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_type_down">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_type_down">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="4" y="4"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_type_right">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_type_right">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="0" y="5"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_type_left">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_type_left">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="4" y="5"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_type_up">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_type_up">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="0" y="4"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_teleport">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_teleport">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="1" x="0" y="3"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_clone">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_clone">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="5" x="0" y="2"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_death_right">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_death_right">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="3" y="0"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_death_left">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_death_left">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="6" x="3" y="0"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_repair">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_repair">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="2" x="1" y="7"/>
 	<time>0.5</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_portrait">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_portrait">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="1" x="0" y="0"/>
 	<time>1.0</time>
 </anim>
-<anim name="zx_sentient_weapon_elite_walk_left">
-	<sheet>zx_sentient_weapon_elite</sheet>
+<anim name="zx_sentientweapon_elite_walk_left">
+	<sheet>zx_sentientweapon_elite</sheet>
 	<desc length="4" x="4" y="12"/>
 	<time>0.5</time>
 </anim>
-<animSheet name="zx_sentient_weapon_loot_missile_3" w="162" h="59" fw="32" fh="59">weapons/zx_sentient_weapon_loot_missile_3_strip5.png</animSheet>
-<weaponAnim name="zx_sentient_weapon_loot_missile_3">
-	<sheet>zx_sentient_weapon_loot_missile_3</sheet>
+
+<animSheet name="zx_sentientweapon_loot_missile_3" w="162" h="59" fw="32" fh="59">weapons/zx_sentientweapon_loot_missile_3_strip5.png</animSheet>
+<weaponAnim name="zx_sentientweapon_loot_missile_3">
+	<sheet>zx_sentientweapon_loot_missile_3</sheet>
 	<desc length="5" x="0" y="0"/>
 	<chargedFrame>3</chargedFrame>
 	<fireFrame>4</fireFrame>
 	<firePoint x="19" y="14"/>
 	<mountPoint x="7" y="38"/>
 </weaponAnim>
+
 <animSheet name="zx_hellfire_1" w="261" h="32" fw="29" fh="32">weapons/zx_hellfire_1_strip9.png</animSheet>
 <weaponAnim name="zx_hellfire_1">
 	<sheet>zx_hellfire_1</sheet>
@@ -407,6 +408,7 @@
 	<desc length="1" x="0" y="0"/>
 	<time>1.0</time>
 </anim>
+
 <animSheet name="zx_bigone" w="558" h="87" fw="62" fh="87">weapons/zx_bigone_strip9.png</animSheet>
 <weaponAnim name="zx_bigone">
 	<sheet>zx_bigone</sheet>
@@ -423,9 +425,10 @@
 	<time>1.0</time>
 </anim>
 
-<animSheet name="mup_pinnacle_thruster" w="280" h="57" fw="70" fh="57">thrusters/mup_pinnacle_thruster.png</animSheet>
-<anim name="mup_pinnacle_thruster">
-	<sheet>mup_pinnacle_thruster</sheet>
+<animSheet name="zxp_pinnacle_thruster" w="280" h="57" fw="70" fh="57">thrusters/zxp_pinnacle_thruster.png</animSheet>
+<anim name="zxp_pinnacle_thruster">
+	<sheet>zxp_pinnacle_thruster</sheet>
 	<desc length="4" x="0" y="0"/>
 	<time>1.0</time>
 </anim>
+</FTL>

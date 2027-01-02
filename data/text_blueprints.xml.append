@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<text name="text_zx_sentient_weapon_assualt_class">Sentient Weapon Assault</text>
-<text name="aug_ADVANCED_CLOAKING_UPGRADES_title">Advanced Cloaking Upgrades</text>
-<text name="aug_ADVANCED_CLOAKING_UPGRADES_desc">This Augment inherits the Effects of Shadow Weaponry 
-</text>
-
+<FTL>
+<text name="text_zx_sentientweapon_assualt_class">Sentient Weapon Assault</text>
+<text name="aug_ZX_ADVANCED_CLOAKING_UPGRADES_title">Advanced Cloaking Upgrades</text>
+<text name="aug_ZX_ADVANCED_CLOAKING_UPGRADES_desc">This augment inherits the effects of Shadow Weaponry.</text>
+</FTL>

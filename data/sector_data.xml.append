@@ -1,3 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
 <sectorDescription name="SECTOR_ZX_SENTIENTWEAPON" unique="false">
 	<nameList>
 		<name>Sentient Space</name>
@@ -5,15 +7,15 @@
 		<name>Sentient Outskirts</name>
 	</nameList>
 	<trackList>
-		<track>more_pinnacle</track>
+		<track>zx_pinnacle</track>
 	</trackList>
 	<rarityList>
 		<blueprint name="lanius" rarity="4"/>
 		<blueprint name="lanius_welder" rarity="3"/>
-		<blueprint name="zx_sentient_weapon" rarity="4"/>
-		<blueprint name="zx_sentient_weapon_elite" rarity="3"/>
+		<blueprint name="zx_sentientweapon" rarity="4"/>
+		<blueprint name="zx_sentientweapon_elite" rarity="3"/>
 	</rarityList>
-	<startEvent>ENTER_ZX_SENTIENT_WEAPONS</startEvent>
+	<startEvent>ENTER_ZX_SENTIENTWEAPON</startEvent>
 	<removeFirstBeaconNebula/>
 	<exitBeacon event="FINISH_BEACON" nebulaEvent="FINISH_BEACON_NEBULA" rebelEvent="FINISH_BEACON_FLEET_ELITE"/>
 	<rebelBeacon event="FLEET_THREAT_MEDIUM" nebulaEvent="NEBULA_LIGHT_FLEET_THREAT_MEDIUM"/>
@@ -35,5 +37,4 @@
 <mod:findName type="sectorType" name="SECTOR_LIST_NEUTRAL">
 	<mod-append:sector>SECTOR_ZX_SENTIENTWEAPON</mod-append:sector>
 </mod:findName>
-
-
+</FTL>

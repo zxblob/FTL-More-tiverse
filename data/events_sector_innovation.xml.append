@@ -1,12 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
 <mod:findName type="event" name="ESTATE_LEGION_DEFEAT">
-    <mod-append:choice blue="true" req="LIST_ZX_SENTIENT_WEAPONS_CREW">
-        <text>TEXT STUFF</text>
-        <event>
-            <text>AAAA</text>
-            <choice hidden="true">
-                <text>Continue...</text>
-                <event load="COMBAT_CHECK"/>
-            </choice>
-        </event>
-    </mod-append:choice>
+	<mod-append:choice blue="true" req="LIST_CREW_ZX_SENTIENTWEAPON">
+		<text>TEXT STUFF</text>
+		<event>
+			<text>AAAA</text>
+			<choice hidden="true">
+				<text>Continue...</text>
+				<event load="COMBAT_CHECK"/>
+			</choice>
+		</event>
+	</mod-append:choice>
 </mod:findName>
+</FTL>

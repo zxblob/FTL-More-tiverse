@@ -1,9 +1,12 @@
-<text name="atlas_sentient_weapons_generic">Name: Sentient Weapon Controlled Sector
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
+<text name="atlas_zx_sentientweapon_generic">Name: Sentient Weapon Controlled Sector
 Type: Neutral
 Unique: False
 Dominant Faction: The Sentient Weapon Collective
 Rebel Threat Level: Low
 Locations of Interest: None
 
-The Sentient Weapons are usually Friendly towards Federation Visitors, though you should avoid any mention of Engi. If you were to pick a Fight with a Sentient Weapon, you should be prepared for their advanced Technologies and their good Armaments. <!-- Mephisto please improve -->
+The Sentient Weapons are usually friendly towards Federation visitors, though you should avoid any mention of Engi. If you were to pick a fight with a Sentient Weapon, you should be prepared for their advanced technology and good armaments. <!-- Mephisto please improve -->
 </text>
+</FTL>

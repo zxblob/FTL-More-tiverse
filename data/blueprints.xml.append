@@ -1,3 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
 <!--<crewBlueprint name="unique_zx_francis">
 	<desc> Insert Desc here
 
@@ -35,14 +37,13 @@
 	</colorList>
 </crewBlueprint>-->
 
-
 <weaponBlueprint name="ZX_PINPOINT_YURI">
 	<type>BEAM</type>
 	<tip>tip_madness</tip>
 	<title>Yuri Beam</title>
 	<short>Yuri Beam</short>
 	<desc>haha ✂ ️✂ ️✂ ️✂️</desc>
-	<tooltip>Pinpoint weapon, 3 Damage </tooltip>
+	<tooltip>Pinpoint weapon, 3 Damage</tooltip>
 	<damage>3</damage>
 	<sysDamage>1.5</sysDamage>
 	<persDamage>0.5</persDamage>
@@ -89,19 +90,21 @@
 	<iconImage>beam</iconImage>
 	<noSysDamage>true</noSysDamage>
 </weaponBlueprint>
-<crewBlueprint name="zx_sentient_weapon">
-	<desc>The Sentient Weapons that once went Rogue during the Rusting Hulk event, in a new Form that's adapted to the Multiverse.</desc>
+
+<crewBlueprint name="zx_sentientweapon">
+	<desc>The Sentient Weapons that once went rogue during the Rusting Hulk event, in a new form adapted to the multiverse.</desc>
 	<cost>75</cost>
 	<bp>2</bp>
 	<title>Sentient Weapon</title>
 	<short>Sentient Weapon</short>
 	<rarity>0</rarity>
 	<powerList>
-		<power>- Higly Increased Firerate, at the Cost of Damage in both Melee and Ranged Combat.</power>
+		<power>-Highly increased firerate, at the cost of damage in both melee and ranged combat.</power>
 	</powerList>
 </crewBlueprint>
-<crewBlueprint name="zx_sentient_weapon_elite">
-	<desc>A Sentient Weapon Elite, meant for total Destruction and Wrath.</desc>
+
+<crewBlueprint name="zx_sentientweapon_elite">
+	<desc>A Sentient Weapon Annihilator, meant for total destruction and wrath.</desc>
 	<cost>125</cost>
 	<bp>2</bp>
 	<title>Sentient Annihilator</title>
@@ -112,10 +115,10 @@
 	</powerList>
 </crewBlueprint>
 
-<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON" layout="mup_zxsentientweapon_a" img="mup_zxsentientweapon_a">
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENTWEAPON" layout="zxp_sentientweapon_a" img="zxp_sentientweapon_a">
 	<class>Sentient Weapon Cruiser</class>
 	<name>Zenith</name>
-	<desc>Rogue robots once built by the Pinnacle Robots, now working for themselves aboard this cruiser.</desc>
+	<desc>Rogue robots once built by Pinnacle Robotics, now working for themselves aboard this cruiser.</desc>
 	<systemList>
 		<battery power="1" room="21" start="false" img="room_battery_3" />
 		<cloaking power="1" room="26" start="false" img="room_cloaking_12" />
@@ -183,13 +186,13 @@
 	</droneList>
 	<health amount="30" />
 	<maxPower amount="8" />
-	<crewCount amount="1" class="zx_sentient_weapon" />
-	<crewCount amount="1" class="zx_sentient_weapon" />
-	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="zx_sentientweapon" />
+	<crewCount amount="1" class="zx_sentientweapon" />
+	<crewCount amount="1" class="zx_sentientweapon" />
 	<mv-mapImage>map_icon_ship</mv-mapImage>
 </shipBlueprint>
 
-<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_2" layout="mup_zxsentientweapon_b" img="mup_zxsentientweapon_b">
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENTWEAPON_2" layout="zxp_sentientweapon_b" img="zxp_sentientweapon_b">
 	<class>Sentient Weapon Cruiser</class>
 	<name>The Silver Psion</name>
 	<desc>This ship is a result of the alliance between the Lanius and the Sentient Weapons.</desc>
@@ -255,7 +258,7 @@
 	<droneList drones="0" count="3" />
 	<health amount="30" />
 	<maxPower amount="8" />
-	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="zx_sentientweapon" />
 	<crewCount amount="1" class="lanius" />
 	<crewCount amount="1" class="lanius" />
 	<aug name="COMBAT_OXYGEN_JAMMER" />
@@ -263,7 +266,7 @@
 	<mv-mapImage>map_icon_ship</mv-mapImage>
 </shipBlueprint>
 
-<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_3" layout="mup_zxsentientweapon_c" img="mup_zxsentientweapon_c">
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENTWEAPON_3" layout="zxp_sentientweapon_c" img="zxp_sentientweapon_c">
 	<class>Sentient Weapon Cruiser</class>
 	<name>Major Boom</name>
 	<desc>This powerful cruiser was built by the Sentient Weapons in honor of Pinnacle Robotics' Boom Artillery.</desc>
@@ -332,16 +335,17 @@
 	<droneList drones="0" count="2" />
 	<health amount="30" />
 	<maxPower amount="7" />
-	<crewCount amount="1" class="zx_sentient_weapon_elite" />
+	<crewCount amount="1" class="zx_sentientweapon_elite" />
 	<crewCount amount="1" class="lanius_welder" />
 	<mv-mapImage>map_icon_ship</mv-mapImage>
 </shipBlueprint>
-<weaponBlueprint name="ZX_SENTIENT_WEAPON_LOOT_MISSILE_3">
+
+<weaponBlueprint name="ZX_SENTIENTWEAPON_LOOT_MISSILE_3">
 	<type>MISSILES</type>
 	<title>'Hermes' Heavy Missiles</title>
 	<short>'Hermes'</short>
-	<desc>Special Loot Weapon. See Tooltip in Inventory to see improvements over base Version.</desc>
-	<tooltip>+1 Missle Shot -1 Damage +2 Cooldown</tooltip>
+	<desc>Special loot weapon. See tooltip in the inventory to check the improvements over the base version.</desc>
+	<tooltip>+1 Missle Shot -1 Damage +2 Cooldown</tooltip> <!-- wrong tag, should be tip -->
 	<damage>2</damage>
 	<missiles>1</missiles>
 	<accuracyMod>10</accuracyMod>
@@ -372,10 +376,11 @@
 	<missSounds>
 		<sound>miss</sound>
 	</missSounds>
-	<weaponArt>zx_sentient_weapon_loot_missile_3</weaponArt>
+	<weaponArt>zx_sentientweapon_loot_missile_3</weaponArt>
 	<iconImage>missile</iconImage>
 </weaponBlueprint>
-<droneBlueprint name="ZX_SW_MINE_DRONE">
+
+<droneBlueprint name="ZX_SENTIENTWEAPON_MINE_DRONE">
 	<type>COMBAT</type>
 	<tip>tip_combat</tip>
 	<title>Minelauncher Drone</title>
@@ -392,49 +397,48 @@
 	<rarity>0</rarity>
 	<iconImage></iconImage>
 </droneBlueprint>
-
-
 <weaponBlueprint name="ZX_DRONE_MINE" NOLOC="1">
-    <type>MINELAUNCHER</type>
-    <title>Drone Minelauncher</title>
-    <short>M. 0</short>
-    <short>STUPID MISSILES</short>
-    <desc>This should never appear in the store: BUG</desc>
-    <damage>1</damage>
-    <shots>1</shots>
-    <sp>5</sp>
-    <fireChance>1</fireChance>
-    <breachChance>1</breachChance>
-    <cooldown>1</cooldown>
-    <rarity>0</rarity>
-    <projectiles>
-        <projectile count="3" fake="false">mines/zx_mine_minedrone.png</projectile>
-    </projectiles>
-    <launchSounds>
-        <sound>smallMissile1</sound>
-        <sound>smallMissile2</sound>
-    </launchSounds>
-    <hitShipSounds>
-        <sound>smallExplosion</sound>
-    </hitShipSounds>
-    <hitShieldSounds>
-        <sound>hitShield1</sound>
-        <sound>hitShield2</sound>
-        <sound>hitShield3</sound>
-    </hitShieldSounds>
-    <missSounds>
-        <sound>miss</sound>
-    </missSounds>
-    <weaponArt>missiles_1</weaponArt>
-    <accuracyMod>10</accuracyMod>
+	<type>MINELAUNCHER</type>
+	<title>Drone Minelauncher</title>
+	<short>M. 0</short>
+	<short>STUPID MISSILES</short>
+	<desc>This should never appear in the store: BUG</desc>
+	<damage>1</damage>
+	<shots>1</shots>
+	<sp>5</sp>
+	<fireChance>1</fireChance>
+	<breachChance>1</breachChance>
+	<cooldown>1</cooldown>
+	<rarity>0</rarity>
+	<projectiles>
+		<projectile count="3" fake="false">mines/zx_mine_minedrone.png</projectile>
+	</projectiles>
+	<launchSounds>
+		<sound>smallMissile1</sound>
+		<sound>smallMissile2</sound>
+	</launchSounds>
+	<hitShipSounds>
+		<sound>smallExplosion</sound>
+	</hitShipSounds>
+	<hitShieldSounds>
+		<sound>hitShield1</sound>
+		<sound>hitShield2</sound>
+		<sound>hitShield3</sound>
+	</hitShieldSounds>
+	<missSounds>
+		<sound>miss</sound>
+	</missSounds>
+	<weaponArt>missiles_1</weaponArt>
+	<accuracyMod>10</accuracyMod>
 </weaponBlueprint>
+
 <weaponBlueprint name="ZX_HELLFIRE_1">
 	<type>MISSILES</type>
 	<tip>tip_missiles</tip>
-	<title>'Myriad' Multi-missilelauncher</title>
+	<title>'Myriad' Multi-Missile Launcher</title>
 	<short>'Myriad'</short>
-	<desc>A New Type of Missile Launcher that relies heavily on its Amount of Missiles being shot instead of bigger, stonger Missiles.</desc>
-	<tooltip>Fires 12 missile; Needs 4 To Hit a Room to Damage; pierces all shields.</tooltip>
+	<desc>A new Type of missile launcher that shoots a huge barrage of small missiles. However, these missiles are much weaker than standard, requiring four to hit a room to damage it.</desc>
+	<tooltip>Fires 12 missiles; needs 4 to hit a room to damage; pierces all shields.</tooltip>
 	<damage>1</damage>
 	<missiles>1</missiles>
 	<speed>65</speed>
@@ -468,12 +472,14 @@
 	<weaponArt>zx_hellfire_1</weaponArt>
 	<iconImage>missile</iconImage>
 </weaponBlueprint>
+
 <weaponBlueprint name="ZX_BIGONE">
 	<type>MISSILES</type>
 	<title>The 'Big One'</title>
 	<short>'Big One'</short>
-	<desc>This Unholy Prototype by Arcadia Research and Development is a minature Thermonuclear Warhead. Originally it wasnt meant to be used in Ship-to-Ship Combat, but due to it being stolen by Free Mantis 'Cowboys' it is now being used to cause havoc among the Multiverse.</desc>
-	<tooltip>Fires 1 missile; 4 Self Damage; 8 damage; pierces all shields; high breach and fire chance; consumes 2 Missiles</tooltip>
+	<!-- should probably be a custom description -->
+	<desc>This unholy prototype by Arcadia Research and Development is a minature thermonuclear warhead. Originally, it wasn't meant to be used in normal ship combat; shooting it requires double the standard missile materials, and the recoil is too strong for most ships to shoot it unscathed. Due to being stolen by Free Mantis 'cowboys,' however, it is now being used to cause havoc across the multiverse. </desc>
+	<tooltip>Fires 1 missile; 4 self damage; 8 damage; pierces all shields; high breach and fire chance; consumes 2 missiles</tooltip>
 	<damage>8</damage>
 	<accuracyMod>10</accuracyMod>
 	<missiles>2</missiles>
@@ -507,11 +513,12 @@
 	<weaponArt>zx_bigone</weaponArt>
 	<iconImage>missile</iconImage>
 </weaponBlueprint>
-<weaponBlueprint name="ARTILLERY_REBEL_MISSILE_COPY">
+
+<weaponBlueprint name="ZX_SENTIENTWEAPON_ELITE_MISSILE_ARTILLERY">
 	<type>MISSILES</type>
-	<title>ZX_SW_ELITE_MISSILE_ARTILLERY</title>
-	<short>ZX_SW_ELITE_MISSILE_ARTILLERY</short>
-	<desc>[Base cooldown: 50] Fires a Giant Missile which does heavy damage and never misses.</desc>
+	<title>ZX_SENTIENTWEAPON_ELITE_MISSILE_ARTILLERY</title>
+	<short>ZX_SENTIENTWEAPON_ELITE_MISSILE_ARTILLERY</short>
+	<desc>[Base cooldown: 50] Fires a giant missile which does heavy damage and never misses.</desc>
 	<tooltip>Artillery: Fires an array of 3 missiles which do heavy damage and never miss.</tooltip>
 	<damage>8</damage>
 	<missiles>0</missiles>
@@ -543,12 +550,12 @@
 	</missSounds>
 </weaponBlueprint>
 
-<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE" layout="mup_zxsentientweaponelite_a" img="mup_zxsentientweaponelite_a">
+<shipBlueprint name="PLAYER_SHIP_ZX_SENTIENTWEAPON_ELITE" layout="zxpe_sentientweapon_a" img="zxpe_sentientweapon_a">
 	<class>Annihilator Cruiser</class>
 	<name>The Pinnacle</name>
-	<desc>The Annihilator Cruiser is an advanced vessel capable of dealing with even the strongest foes thanks to its powerful artillery and its elite crew.</desc>
+	<desc>The Annihilator Cruiser is an advanced vessel capable of dealing with even the strongest foes thanks to its powerful artillery and elite crew.</desc>
 	<systemList>
-		<artillery power="1" room="1" start="true" weapon="ARTILLERY_REBEL_MISSILE_COPY" img="room_artillery" />
+		<artillery power="1" room="1" start="true" weapon="ZX_SENTIENTWEAPON_ELITE_MISSILE_ARTILLERY" img="room_artillery" />
 		<battery power="1" room="21" start="false" img="room_battery_5" />
 		<cloaking power="1" room="15" start="false" img="room_cloaking_4" />
 		<clonebay power="1" room="6" start="false">
@@ -613,27 +620,26 @@
 	</droneList>
 	<health amount="30" />
 	<maxPower amount="8" />
-	<crewCount amount="1" class="zx_sentient_weapon_elite" />
-	<crewCount amount="1" class="zx_sentient_weapon_elite" />
-	<crewCount amount="1" class="zx_sentient_weapon_elite" />
+	<crewCount amount="1" class="zx_sentientweapon_elite" />
+	<crewCount amount="1" class="zx_sentientweapon_elite" />
+	<crewCount amount="1" class="zx_sentientweapon_elite" />
 	<crewCount amount="1" class="lanius_welder" />
 	<aug name="EX_DRONE_SPEED" />
 	<aug name="EX_ZOLTAN_BYPASS" />
 </shipBlueprint>
 
-<augBlueprint name="ADVANCED_CLOAKING_UPGRADES">
-	<title id="aug_ADVANCED_CLOAKING_UPGRADES_title"/>
-	<desc id="aug_ADVANCED_CLOAKING_UPGRADES_desc"/>
+<augBlueprint name="ZX_ADVANCED_CLOAKING_UPGRADES">
+	<title id="aug_ZX_ADVANCED_CLOAKING_UPGRADES_title"/>
+	<desc id="aug_ZX_ADVANCED_CLOAKING_UPGRADES_desc"/>
 	<cost>75</cost>
 	<rarity>0</rarity>
 	<stackable>false</stackable>
 </augBlueprint>
 
-
-<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE" layout="mup_zx_pinnacle_a" img="mup_zx_pinnacle_a">
+<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE" layout="zxp_pinnacle_a" img="zxp_pinnacle_a">
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Frozen Titan</name>
-	<desc>This Cruiser is the last what is left of Pinnacle Robotics after it's Acquisition by Wentworth Innovations. They have managed to get a Sentient Weapon onboard of their Ship, after they told it of Zenith.</desc>
+	<desc>This cruiser is the last of what is left of Pinnacle Robotics after its acquisition by Wentworth Innovations. They were able to get a Sentient Weapon onboard after telling it of Zenith.</desc>
 	<systemList>
 		<battery power="1" room="18" start="false" img="room_battery" />
 		<cloaking power="1" room="19" start="true" img="room_cloaking_13" />
@@ -702,14 +708,14 @@
 	<maxPower amount="9" />
 	<crewCount amount="1" class="human_engineer" />
 	<crewCount amount="1" class="human_engineer" />
-	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="zx_sentientweapon" />
 	<aug name="ADV_SCANNERS" />
 </shipBlueprint>
 
-<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE_2" layout="mup_zx_pinnacle_b" img="mup_zx_pinnacle_b">
+<shipBlueprint name="PLAYER_SHIP_ZX_PINNACLE_2" layout="zxp_pinnacle_b" img="zxp_pinnacle_b">
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Zenith Guardian</name>
-	<desc>The Zenith Guardian Cruiser was built with the help of the engi to further improve the offensive capabilities of the ship.</desc>
+	<desc>The Zenith Guardian Cruiser was built with the help of the Engi to further improve the offensive capabilities of the ship.</desc>
 	<systemList>
 		<battery power="1" room="1" start="false" img="room_battery" />
 		<cloaking power="1" room="6" start="true" img="room_cloaking_12" />
@@ -778,7 +784,7 @@
 	<maxPower amount="9" />
 	<crewCount amount="1" class="engi" />
 	<crewCount amount="1" class="engi" />
-	<crewCount amount="1" class="zx_sentient_weapon" />
+	<crewCount amount="1" class="zx_sentientweapon" />
 	<crewCount amount="1" class="human_engineer" />
 </shipBlueprint>
-
+</FTL>

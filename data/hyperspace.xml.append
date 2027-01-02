@@ -1,6 +1,7 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
 <!-- <mod:findLike type="crew" limit="1">
-  <mod-append:race name="unique_zx_francis">
+	<mod-append:race name="unique_zx_francis">
 		<animSheet>unique_zx_francis</animSheet>
 		<essential>1</essential>
 		<repairSpeed>0.5</repairSpeed>
@@ -18,9 +19,9 @@
 		<passiveStatBoosts>
 			<statBoost name="statBoost">
 				<statBoost name="damageMultiplier">
-                    <boostType>MULT</boostType>
+					<boostType>MULT</boostType>
 					<amount>0.85</amount>
-                    <shipTarget>CURRENT_ROOM</shipTarget>
+					<shipTarget>CURRENT_ROOM</shipTarget>
 					<crewTarget>ALLIES</crewTarget>
 					<affectsSelf>false</affectsSelf>
 					<priority>0</priority>
@@ -44,7 +45,7 @@
 			<jumpCooldown>full</jumpCooldown>
 			<buttonText>SWIPE</buttonText>
 			<tooltip>[COOLDOWN:10s  DURATION:1s]
-                Massively increases combat damage for a very short window of time.</tooltip>
+				Massively increases combat damage for a very short window of time.</tooltip>
 			<cooldownColor r="231" g="78" b="57"/>
 			<temporaryEffect>
 				<duration>1</duration>
@@ -52,21 +53,20 @@
 				<damageMultiplier>20</damageMultiplier>
 			</temporaryEffect>
 		</powerEffect>
-  </mod-append:race>
+	</mod-append:race>
 </mod:findLike> -->
 
 <events>
-	<eventFile>zx_sentient_weapons_sector</eventFile>
-	<eventFile>sector_zx_sentient_weapon</eventFile>
+	<eventFile>sector_zx_sentientweapon</eventFile>
 </events>
 <crew>
-	<race name="zx_sentient_weapon">
+	<race name="zx_sentientweapon">
 		<maxHealth>175</maxHealth>
 		<moveSpeedMultiplier>0.75</moveSpeedMultiplier>
 		<repairSpeed>1.0</repairSpeed>
 		<damageMultiplier>1</damageMultiplier>
 		<rangedDamageMultiplier>0.15</rangedDamageMultiplier>
-		<shootTimer min="100" max="130"/>              
+		<shootTimer min="100" max="130"/>
 		<animBase>human</animBase>
 		<canSuffocate>false</canSuffocate>
 		<cloneLoseSkills>false</cloneLoseSkills>
@@ -84,13 +84,14 @@
 			<deathSound>engiDeath</deathSound>
 		</deathSounds>
 	</race>
-	<race name="zx_sentient_weapon_elite">
+
+	<race name="zx_sentientweapon_elite">
 		<maxHealth>225</maxHealth>
 		<moveSpeedMultiplier>0.75</moveSpeedMultiplier>
 		<repairSpeed>1.0</repairSpeed>
 		<damageMultiplier>1.0</damageMultiplier>
 		<rangedDamageMultiplier>0.2</rangedDamageMultiplier>
-		<shootTimer min="100" max="130"/>              
+		<shootTimer min="100" max="130"/>
 		<animBase>human</animBase>
 		<canBurn>true</canBurn>
 		<canSuffocate>false</canSuffocate>
@@ -115,29 +116,24 @@
 </crew>
 
 <mod:findLike type="ships" limit="1">
-
-	<mod-append:ship name="PLAYER_SHIP_ZX_SENTIENT_WEAPON" a="true" b="true" c="true" />
-	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON">
+	<mod-append:ship name="PLAYER_SHIP_ZX_SENTIENTWEAPON" a="true" b="true" c="true" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENTWEAPON">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
-	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_2">
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENTWEAPON_2">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>10</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
-	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_3">
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENTWEAPON_3">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
-	
-	
-	
-	
 
-	<mod-append:customShip name="MU_PIRATE_SLUG_REMOTETOMB">
+	<mod-append:customShip name="ZX_PIRATE_SLUG_REMOTETOMB">
 		<shipIcons>
 			<shipIcon>icon_threat</shipIcon>
 			<shipIcon>icon_sluggel</shipIcon>
@@ -155,24 +151,24 @@
 	</mod-append:customShip>
 </mod:findLike>
 <!-- <mod:findLike type="scripts">
-    <mod-append:script>zx_scripts/zx_lua.lua</mod-append:script>
+	<mod-append:script>zx_scripts/zx_lua.lua</mod-append:script>
 </mod:findLike>
 -->
 <mod:findLike type="scripts">
-    <mod-append:script>data/zx_scripts/zx_bigone.lua</mod-append:script>
+	<mod-append:script>data/zx_scripts/zx_bigone.lua</mod-append:script>
 </mod:findLike>
 
-<variable name="rep_sw" op="set" val="0"/>
-<req name="SW_CREW_MORAL" type="all">
-	<name>zx_sentient_weapon_elite</name>
+<variable name="rep_zx_sentientweapon" op="set" val="0"/>
+<req name="SENTIENTWEAPON_CREW_MORAL" type="all">
+	<name>zx_sentientweapon_elite</name>
 	<req lvl="-999" max_lvl="0">
-		<name>rep_sw</name>
+		<name>rep_zx_sentientweapon</name>
 	</req>
 </req>
 
 <mod:findLike type="ships" limit="1">
-	<mod-append:ship name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE" a="true" b="false" c="false" />
-	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE">
+	<mod-append:ship name="PLAYER_SHIP_ZX_SENTIENTWEAPON_ELITE" a="true" b="false" c="false" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_SENTIENTWEAPON_ELITE">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
@@ -180,59 +176,56 @@
 </mod:findLike>
 
 <mod:findLike type="ships" limit="1">
-    <mod:findLike type="shipOrder" limit="1">
-        <!-- SET A -->
-        <mod-append:ship>PLAYER_SHIP_ZX_SENTIENT_WEAPON</mod-append:ship>
-        <mod-append:empty/>
-        <mod-append:empty/>
-        <mod-append:empty/>
-        <!-- -->
-        <mod-append:empty/>
-        <mod-append:empty/>
-        <mod-append:empty/>
-        <mod-append:ship>PLAYER_SHIP_ZX_PINNACLE</mod-append:ship>
-        <!-- -->
-        <mod-append:ship>PLAYER_SHIP_ZX_SENTIENT_WEAPON_ELITE</mod-append:ship>
-        <mod-append:empty/>
-    </mod:findLike>
+	<mod:findLike type="shipOrder" limit="1">
+		<!-- SET A -->
+		<mod-append:ship>PLAYER_SHIP_ZX_SENTIENTWEAPON</mod-append:ship>
+		<mod-append:empty/>
+		<mod-append:empty/>
+		<mod-append:empty/>
+		<!-- -->
+		<mod-append:empty/>
+		<mod-append:empty/>
+		<mod-append:empty/>
+		<mod-append:ship>PLAYER_SHIP_ZX_PINNACLE</mod-append:ship>
+		<!-- -->
+		<mod-append:ship>PLAYER_SHIP_ZX_SENTIENTWEAPON_ELITE</mod-append:ship>
+		<mod-append:empty/>
+	</mod:findLike>
 </mod:findLike>
 
 <mod:findLike type="music">
 	
 </mod:findLike>
-    
+
 <events>	
-	<fleetDef name="CUSTOM_FLEET_SENTIENT_WEAPONS">
-		<ship layer="0">ZX_SW_FLEET_1_SMALL</ship>
-		<ship layer="0">ZX_SW_FLEET_2_SMALL</ship>
-		<ship layer="0">ZX_SW_FLEET_3_SMALL</ship>
-		<ship layer="1">ZX_SW_FLEET_1_MED</ship>
-		<ship layer="1">ZX_SW_FLEET_2_MED</ship>
-		<ship layer="1">ZX_SW_FLEET_3_MED</ship>
-		<ship layer="2">ZX_SW_FLEET_1_LARGE</ship>
-		<ship layer="2">ZX_SW_FLEET_2_LARGE</ship>
-		<ship layer="2">ZX_SW_FLEET_3_LARGE</ship>
-		<bigShip>ZX_SW_FLEET_1_LARGE</bigShip>
+	<fleetDef name="CUSTOM_FLEET_ZX_SENTIENTWEAPON">
+		<ship layer="0">ZX_SENTIENTWEAPON_FLEET_1_SMALL</ship>
+		<ship layer="0">ZX_SENTIENTWEAPON_FLEET_2_SMALL</ship>
+		<ship layer="0">ZX_SENTIENTWEAPON_FLEET_3_SMALL</ship>
+		<ship layer="1">ZX_SENTIENTWEAPON_FLEET_1_MED</ship>
+		<ship layer="1">ZX_SENTIENTWEAPON_FLEET_2_MED</ship>
+		<ship layer="1">ZX_SENTIENTWEAPON_FLEET_3_MED</ship>
+		<ship layer="2">ZX_SENTIENTWEAPON_FLEET_1_LARGE</ship>
+		<ship layer="2">ZX_SENTIENTWEAPON_FLEET_2_LARGE</ship>
+		<ship layer="2">ZX_SENTIENTWEAPON_FLEET_3_LARGE</ship>
+		<bigShip>ZX_SENTIENTWEAPON_FLEET_1_LARGE</bigShip>
 		<numShips layer="2">5</numShips>
 		<numShips layer="1">6</numShips>
 		<numShips layer="0">7</numShips>
 	</fleetDef>
 </events>
+
 <!-- Advanced Cloaking Upgrades: an augment (made by Neutrino) -->
 <mod:findLike type="augments">
-	<mod-append:aug name="ADVANCED_CLOAKING_UPGRADES">
+	<mod-append:aug name="ZX_ADVANCED_CLOAKING_UPGRADES">
 		<function name="UPG_CLOAK_FIRE"/>
 		<locked/>
 	</mod-append:aug>
 </mod:findLike>
+
 <mod:findLike type="scripts">
 	<mod-append:script>data/zx_scripts/advanced_cloaking_upgrades.lua</mod-append:script>
-</mod:findLike>    
-
-
-
-
-
+</mod:findLike>
 
 <mod:findLike type="ships" limit="1">
 	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
@@ -252,7 +245,6 @@
 	</mod-append:customShip>
 </mod:findLike>
 
-
 <mod:findLike type="ships" limit="1">
 	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
 	<mod-append:customShip name="PLAYER_SHIP_ZX_PINNACLE_3">
@@ -261,4 +253,4 @@
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
 </mod:findLike>
-
+</FTL>

@@ -1,64 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <FTL>
-<blueprintList name = "LIST_WEAPONS_ROGUE_AI"> <!--2:1 projectile to missile weapon ratio-->
-    <name>LASER_BURST_3</name>
-    <name>LASER_BURST_5</name>
-    <name>LASER_HULL_1</name>
-    <name>LASER_HULL_2</name>
-    <name>LASER_LIGHT</name>
-    <name>LASER_LIGHT_2</name>
-    <name>LASER_CHARGE_CHAIN</name>
-    <name>LASER_CHAINGUN_ENEMY</name>
-    <name>LASER_HULL_CHAINGUN</name>
-    <name>LASER_CHARGEGUN</name>
+<blueprintList name="LIST_WEAPONS_ZX_ROGUE_AI"> <!--2:1 projectile to missile weapon ratio-->
+	<name>LASER_BURST_3</name>
+	<name>LASER_BURST_5</name>
+	<name>LASER_HULL_1</name>
+	<name>LASER_HULL_2</name>
+	<name>LASER_LIGHT</name>
+	<name>LASER_LIGHT_2</name>
+	<name>LASER_CHARGE_CHAIN</name>
+	<name>LASER_CHAINGUN_ENEMY</name>
+	<name>LASER_HULL_CHAINGUN</name>
+	<name>LASER_CHARGEGUN</name>
 
-    <name>MISSILES_3_ENEMY</name>
-    <name>MISSILES_FIRE_ENEMY</name>
-    <name>MISSILES_BIO_ENEMY</name>
-    <name>MISSILES_STUN_ENEMY</name>
-    <name>MINELAUNCHER_1</name>
+	<name>MISSILES_3_ENEMY</name>
+	<name>MISSILES_FIRE_ENEMY</name>
+	<name>MISSILES_BIO_ENEMY</name>
+	<name>MISSILES_STUN_ENEMY</name>
+	<name>MINELAUNCHER_1</name>
 </blueprintList>
 
-<blueprintList name="LIST_WEAPONS_ROGUE_AI_ELITE"> <!--2:1 projectile to missile weapon ratio-->
-    <name>LASER_BURST_3</name>
-    <name>LASER_BURST_5</name>
-    <name>LASER_HULL_1</name>
-    <name>LASER_HULL_2</name>
-    <name>LASER_LIGHT</name>
-    <name>LASER_LIGHT_2</name>
-    <name>LASER_CHARGE_CHAIN</name>
-    <name>LASER_CHAINGUN_ENEMY</name>
-    <name>LASER_HULL_CHAINGUN</name>
-    <name>LASER_CHAINGUN_2</name>
-    <name>LASER_CHARGEGUN_2</name>
-    <name>LASER_CHARGEGUN_3</name>
+<blueprintList name="LIST_WEAPONS_ZX_ROGUE_AI_ELITE"> <!--2:1 projectile to missile weapon ratio-->
+	<name>LASER_BURST_3</name>
+	<name>LASER_BURST_5</name>
+	<name>LASER_HULL_1</name>
+	<name>LASER_HULL_2</name>
+	<name>LASER_LIGHT</name>
+	<name>LASER_LIGHT_2</name>
+	<name>LASER_CHARGE_CHAIN</name>
+	<name>LASER_CHAINGUN_ENEMY</name>
+	<name>LASER_HULL_CHAINGUN</name>
+	<name>LASER_CHAINGUN_2</name>
+	<name>LASER_CHARGEGUN_2</name>
+	<name>LASER_CHARGEGUN_3</name>
 
-    <name>MISSILES_4_ENEMY</name>
-    <name>MISSILES_FIRE_ENEMY</name>
-    <name>MISSILES_BIO_ENEMY</name>
-    <name>MISSILES_BURST_2_ENEMY</name>
-    <name>MINELAUNCHER_BREACH</name>
-    <name>MINELAUNCHER_2</name>
+	<name>MISSILES_4_ENEMY</name>
+	<name>MISSILES_FIRE_ENEMY</name>
+	<name>MISSILES_BIO_ENEMY</name>
+	<name>MISSILES_BURST_2_ENEMY</name>
+	<name>MINELAUNCHER_BREACH</name>
+	<name>MINELAUNCHER_2</name>
 </blueprintList>
 
-<blueprintList name="LIST_DRONES_ROGUE_AI">
-    <name>BATTLETOG_BOARDER</name>
-    <name>BOARDER_ION</name>
-    <name>DEFENSE_1_ENEMY</name>
-    <name>REPAIR</name>
+<blueprintList name="LIST_DRONES_ZX_ROGUE_AI">
+	<name>BATTLETOG_BOARDER</name>
+	<name>BOARDER_ION</name>
+	<name>DEFENSE_1_ENEMY</name>
+	<name>REPAIR</name>
 </blueprintList>
 
-<blueprintList name="LIST_DRONES_ROGUE_AI_ELITE">
-    <name>BATTLETOG_BOARDER</name>
-    <name>BATTLETOG2_BOARDER</name>
-    <name>BOARDER_ION</name>
-    <name>DEFENSE_1_ENEMY</name>
-    <name>RECON_BOARDER</name>
-    <name>REPAIR</name>
+<blueprintList name="LIST_DRONES_ZX_ROGUE_AI_ELITE">
+	<name>BATTLETOG_BOARDER</name>
+	<name>BATTLETOG2_BOARDER</name>
+	<name>BOARDER_ION</name>
+	<name>DEFENSE_1_ENEMY</name>
+	<name>RECON_BOARDER</name>
+	<name>REPAIR</name>
 </blueprintList>
 
-
-<shipBlueprint name="MU_ZX_SENTIENT_WEAPON_GUARD" layout="mu_zx_sentient_weapon_guard_a" img="mu_zx_sentient_weapon_guard_a">
+<shipBlueprint name="ZX_SENTIENTWEAPON_GUARD" layout="zx_sentientweapon_guard_a" img="zx_sentientweapon_guard_a">
 	<class>Sentient Weapon Guard</class>
 	<minSector>1</minSector>
 	<maxSector>8</maxSector>
@@ -74,42 +73,42 @@
 	</systemList>
 	<weaponSlots>4</weaponSlots>
 	<droneSlots>3</droneSlots>
-	<weaponList missiles="15" count="4" load="LIST_WEAPONS_ROGUE_AI" />
-	<droneList drones="10" count="3" load="LIST_DRONES_ROGUE_AI" />
+	<weaponList missiles="15" count="4" load="LIST_WEAPONS_ZX_ROGUE_AI" />
+	<droneList drones="10" count="3" load="LIST_DRONES_ZX_ROGUE_AI_ELITE" />
 	<health amount="12" />
 	<maxPower amount="8" />
-	<crewCount amount="3" max="7" class="zx_sentient_weapon" />
+	<crewCount amount="3" max="7" class="zx_sentientweapon" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="EX_DRONE_SPEED" />
 </shipBlueprint>
 
-<shipBlueprint name="MU_ZX_SENTIENT_WEAPON_GUARD_ELITE" layout="mu_zx_sentient_weapon_guard_elite" img="mu_zx_sentient_weapon_guard_elite">
-<class>Annihilator Guard</class>
-<minSector>1</minSector>
-<maxSector>8</maxSector>
-<systemList>
-<cloaking power="1" max="1" room="4" start="true"/>
-<doors power="2" max="2" room="7" start="true"/>
-<drones power="2" max="10" room="1" start="true"/>
-<engines power="1" max="3" room="5" start="true"/>
-<hacking power="1" max="2" room="8" start="true"/>
-<pilot power="1" max="3" room="9" start="true"/>
-<shields power="2" max="8" room="12" start="true"/>
-<teleporter power="1" max="1" room="2" start="false"/>
-<weapons power="4" max="8" room="0" start="true"/>
-</systemList>
-<weaponSlots>4</weaponSlots>
-<droneSlots>3</droneSlots>
-<weaponList missiles="15" count="4" load="LIST_WEAPONS_ROGUE_AI_ELITE"/>
-<droneList drones="10" count="3" load="LIST_DRONES_ROGUE_AI_ELITE"/>
-<health amount="10"/>
-<maxPower amount="10"/>
-<crewCount amount="3" max="7" class="zx_sentient_weapon_elite"/>
-<boardingAI>sabotage</boardingAI>
-<aug name="EX_DRONE_SPEED"/>
+<shipBlueprint name="ZX_SENTIENTWEAPON_GUARD_ELITE" layout="zxe_sentientweapon_guard" img="zxe_sentientweapon_guard">
+	<class>Annihilator Guard</class>
+	<minSector>1</minSector>
+	<maxSector>8</maxSector>
+	<systemList>
+		<cloaking power="1" max="1" room="4" start="true"/>
+		<doors power="2" max="2" room="7" start="true"/>
+		<drones power="2" max="10" room="1" start="true"/>
+		<engines power="1" max="3" room="5" start="true"/>
+		<hacking power="1" max="2" room="8" start="true"/>
+		<pilot power="1" max="3" room="9" start="true"/>
+		<shields power="2" max="8" room="12" start="true"/>
+		<teleporter power="1" max="1" room="2" start="false"/>
+		<weapons power="4" max="8" room="0" start="true"/>
+	</systemList>
+	<weaponSlots>4</weaponSlots>
+	<droneSlots>3</droneSlots>
+	<weaponList missiles="15" count="4" load="LIST_WEAPONS_ZX_ROGUE_AI_ELITE"/>
+	<droneList drones="10" count="3" load="LIST_DRONES_ZX_ROGUE_AI_ELITE_ELITE"/>
+	<health amount="10"/>
+	<maxPower amount="10"/>
+	<crewCount amount="3" max="7" class="zx_sentientweapon_elite"/>
+	<boardingAI>sabotage</boardingAI>
+	<aug name="EX_DRONE_SPEED"/>
 </shipBlueprint>
 
-<shipBlueprint name="MU_ZX_SENTIENT_WEAPON_TRANSPORT" layout="mu_sentient_weapon_transport" img="mu_sentient_weapon_transport">
+<shipBlueprint name="ZX_SENTIENTWEAPON_TRANSPORT" layout="zx_sentientweapon_transport" img="zx_sentientweapon_transport">
 	<class>Sentient Weapon Transport</class>
 	<minSector>1</minSector>
 	<maxSector>8</maxSector>
@@ -127,17 +126,16 @@
 	</systemList>
 	<weaponSlots>4</weaponSlots>
 	<droneSlots>2</droneSlots>
-	<weaponList missiles="12" count="4" load="LIST_WEAPONS_ROGUE_AI" />
-	<droneList drones="10" count="2" load="LIST_DRONES_ROGUE_AI" />
+	<weaponList missiles="12" count="4" load="LIST_WEAPONS_ZX_ROGUE_AI" />
+	<droneList drones="10" count="2" load="LIST_DRONES_ZX_ROGUE_AI_ELITE" />
 	<health amount="10" />
 	<maxPower amount="8" />
-	<crewCount amount="3" max="6" class="zx_sentient_weapon" />
+	<crewCount amount="3" max="6" class="zx_sentientweapon" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="EX_DRONE_SPEED" />
 </shipBlueprint>
 
-
-<shipBlueprint name="MU_ZX_SENTIENT_WEAPON_SCOUT" layout="mu_zx_sentient_weapon_scout" img="mu_zx_sentient_weapon_scout">
+<shipBlueprint name="ZX_SENTIENTWEAPON_SCOUT" layout="zx_sentientweapon_scout" img="zx_sentientweapon_scout">
 	<class>Sentient Weapon Scout</class>
 	<minSector>1</minSector>
 	<maxSector>8</maxSector>
@@ -156,12 +154,12 @@
 	<droneList drones="5" count="0" load="LIST_DRONES_SEPARATIST" />
 	<health amount="7" />
 	<maxPower amount="7" />
-	<crewCount amount="2" max="4" class="zx_sentient_weapon" />
+	<crewCount amount="2" max="4" class="zx_sentientweapon" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="EX_DRONE_SPEED" />
 </shipBlueprint>
 
-<shipBlueprint name="MU_ZX_SENTIENT_WEAPON_SCOUT_ELITE" layout="mu_zx_sentient_weapon_scout_elite" img="mu_zx_sentient_weapon_scout_elite">
+<shipBlueprint name="ZX_SENTIENTWEAPON_SCOUT_ELITE" layout="zxe_sentientweapon_scout" img="zxe_sentientweapon_scout">
 	<class>Annihilator Scout</class>
 	<minSector>1</minSector>
 	<maxSector>8</maxSector>
@@ -180,12 +178,12 @@
 	<droneList drones="6" count="2" load="LIST_DRONES_SEPARATIST" />
 	<health amount="9" />
 	<maxPower amount="12" />
-	<crewCount amount="2" max="4" class="zx_sentient_weapon_elite" />
+	<crewCount amount="2" max="4" class="zx_sentientweapon_elite" />
 	<boardingAI>sabotage</boardingAI>
 	<aug name="EX_DRONE_SPEED" />
 </shipBlueprint>
 
-<shipBlueprint name="MU_PIRATE_SLUG_REMOTETOMB" layout="mu_pirate_slug_remotetomb" img="mu_pirate_slug_remotetomb">
+<shipBlueprint name="ZX_PIRATE_SLUG_REMOTETOMB" layout="zx_pirate_slug_remotetomb" img="zx_pirate_slug_remotetomb">
 	<class>The RemoteTomb</class>
 	<minSector>1</minSector>
 	<maxSector>8</maxSector>
@@ -217,40 +215,38 @@
 	<aug name="SPEED_SUITS" />
 </shipBlueprint>
 
-</FTL>
+<blueprintList name="LIST_CREW_ZX_SENTIENTWEAPON">
+	<name>zx_sentientweapon</name>
+	<name>zx_sentientweapon_elite</name>
+</blueprintList>
 
-<blueprintList name="LIST_CREW_ZX_SENTIENT_WEAPONS_ALLIED">
-	<name>zx_sentient_weapon</name>
-	<name>zx_sentient_weapon_elite</name>
+<blueprintList name="LIST_CREW_ZX_SENTIENTWEAPON_ALLIED">
+	<name>zx_sentientweapon</name>
+	<name>zx_sentientweapon_elite</name>
 	<name>lanius</name>
 	<name>lanius_welder</name>
 </blueprintList>
 
-<blueprintList name="LIST_LOOT_ZX_SENTIENT_WEAPONS">
-	<name>ZX_SENTIENT_WEAPON_LOOT_MISSILE_3</name>
-	<name>ZX_SW_MINE_DRONE</name>
-</blueprintList>
-
-
-<blueprintList name="LIST_ZX_SENTIENT_WEAPONS_CREW">
-	<name>zx_sentient_weapon</name>
-	<name>zx_sentient_weapon_elite</name>
+<blueprintList name="LIST_LOOT_ZX_SENTIENTWEAPON">
+	<name>ZX_SENTIENTWEAPON_LOOT_MISSILE_3</name>
+	<name>ZX_SENTIENTWEAPON_MINE_DRONE</name>
 </blueprintList>
 
 <mod:findName type= "blueprintList" name="LIST_CREW_ALIENS">
-	<mod-append:name>zx_sentient_weapon</mod-append:name>
-	<mod-append:name>zx_sentient_weapon_elite</mod-append:name>
+	<mod-append:name>zx_sentientweapon</mod-append:name>
+	<mod-append:name>zx_sentientweapon_elite</mod-append:name>
 </mod:findName>
 
 <mod:findName type= "blueprintList" name="LIST_CREW_METAL">
-	<mod-append:name>zx_sentient_weapon</mod-append:name>
-	<mod-append:name>zx_sentient_weapon_elite</mod-append:name>
+	<mod-append:name>zx_sentientweapon</mod-append:name>
+	<mod-append:name>zx_sentientweapon_elite</mod-append:name>
 </mod:findName>
 
 <mod:findName type= "blueprintList" name="LIST_CREW_ELITE">
-	<mod-append:name>zx_sentient_weapon_elite</mod-append:name>
+	<mod-append:name>zx_sentientweapon_elite</mod-append:name>
 </mod:findName>
 
 <mod:findName type= "blueprintList" name="LIST_CREW_ELITE_FIRE">
-	<mod-append:name>zx_sentient_weapon_elite</mod-append:name>
+	<mod-append:name>zx_sentientweapon_elite</mod-append:name>
 </mod:findName>
+</FTL>

@@ -1,7 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FTL>
 <music>
 	<track>
-		<name>more_pinnacle</name>
-		<explore>MUS_pinnacleEXPLORE.ogg</explore>
-		<combat>MUS_pinnacleBATTLE.ogg</combat>
+		<name>zx_pinnacle</name>
+		<explore>zx_MUS_pinnacleEXPLORE.ogg</explore>
+		<combat>zx_MUS_pinnacleBATTLE.ogg</combat>
 	</track>
 </music>
+</FTL>
