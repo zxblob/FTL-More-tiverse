@@ -116,6 +116,7 @@
 	<class>Sentient Weapon Cruiser</class>
 	<name>Zenith</name>
 	<desc>Rogue robots once built by the Pinnacle Robots, now working for themselves aboard this cruiser.</desc>
+	<mv-mapImage>map_icon_zxp_sentientweapon_a</mv-mapImage>
 	<systemList>
 		<battery power="1" room="21" start="false" img="room_battery_3" />
 		<cloaking power="1" room="26" start="false" img="room_cloaking_12" />
@@ -193,6 +194,7 @@
 	<class>Sentient Weapon Cruiser</class>
 	<name>The Silver Psion</name>
 	<desc>This ship is a result of the alliance between the Lanius and the Sentient Weapons.</desc>
+	<mv-mapImage>map_icon_zxp_sentientweapon_a</mv-mapImage>
 	<systemList>
 		<battery power="1" room="16" start="false" img="room_battery_7" />
 		<cloaking power="1" room="3" start="false" img="room_cloaking_13" />
@@ -267,6 +269,7 @@
 	<class>Sentient Weapon Cruiser</class>
 	<name>Major Boom</name>
 	<desc>This powerful cruiser was built by the Sentient Weapons in honor of Pinnacle Robotics' Boom Artillery.</desc>
+	<mv-mapImage>map_icon_zxp_sentientweapon_a</mv-mapImage>
 	<systemList>
 		<artillery power="1" room="3" start="true" weapon="ARTILLERY_MFK_2" img="room_artillery_4" />
 		<battery power="1" room="18" start="false" img="room_battery" />
@@ -547,6 +550,7 @@
 	<class>Annihilator Cruiser</class>
 	<name>The Pinnacle</name>
 	<desc>The Annihilator Cruiser is an advanced vessel capable of dealing with even the strongest foes thanks to its powerful artillery and its elite crew.</desc>
+	<mv-mapImage>map_icon_zxp_sentientweapon_a</mv-mapImage>
 	<systemList>
 		<artillery power="1" room="1" start="true" weapon="ARTILLERY_REBEL_MISSILE_COPY" img="room_artillery" />
 		<battery power="1" room="21" start="false" img="room_battery_5" />
@@ -785,10 +789,12 @@
 </shipBlueprint>
 
 
+
 <shipBlueprint name="PLAYER_SHIP_ZX_ZOLTAN_LIMIT" layout="mup_zx_zoltanlimit" img="mup_zx_zoltanlimit">
 	<class>Unoptimized Zoltan Cruiser</class>
 	<name>Hunk of Junk</name>
 	<desc>Some Moron forgot to install a Reactor into this stiched together Zoltan Cruiser. I dont think you can even call this a Cruiser anymore at this Point.</desc>
+	<mv-mapImage>map_icon_zxp_zoltan_a</mv-mapImage>
 	<systemList>
 		<battery power="1" room="17" start="false" img="room_battery_3" />
 		<cloaking power="1" room="10" start="true" img="room_cloaking_12" />
