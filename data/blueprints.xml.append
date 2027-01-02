@@ -782,3 +782,90 @@
 	<crewCount amount="1" class="human_engineer" />
 </shipBlueprint>
 
+
+<shipBlueprint name="PLAYER_SHIP_ZX_ZOLTAN_LIMIT" layout="mup_zx_zoltanlimit" img="mup_zx_zoltanlimit">
+	<class>Unoptimized Zoltan Cruiser</class>
+	<name>Hunk of Junk</name>
+	<desc>Some Moron forgot to install a Reactor into this stiched together Zoltan Cruiser. I dont think you can even call this a Cruiser anymore at this Point.</desc>
+	<systemList>
+		<battery power="1" room="17" start="false" img="room_battery_3" />
+		<cloaking power="1" room="10" start="true" img="room_cloaking_12" />
+		<clonebay power="1" max="2" room="3" start="false">
+			<slot>
+				<number>1</number>
+			</slot>
+		</clonebay>
+		<doors power="2" room="15" start="true" img="room_doors_10">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</doors>
+		<drones power="1" max="5" room="8" start="true" img="room_drones_6" />
+		<engines power="2" max="5" room="0" start="true" img="room_engines_4">
+			<slot>
+				<direction>down</direction>
+				<number>2</number>
+			</slot>
+		</engines>
+		<hacking power="1" max="1" room="6" start="false" img="room_hacking_12" />
+		<medbay power="1" max="1" room="3" start="true" img="room_medbay">
+			<slot>
+				<number>1</number>
+			</slot>
+		</medbay>
+		<mind power="1" max="1" room="7" start="false" img="room_mind_3" />
+		<oxygen power="1" room="14" start="true" img="room_oxygen_2" />
+		<pilot power="1" max="2" room="1" start="true" img="room_pilot_2">
+			<slot>
+				<direction>right</direction>
+				<number>1</number>
+			</slot>
+		</pilot>
+		<sensors power="1" room="11" start="true" img="room_sensors_9">
+			<slot>
+				<direction>up</direction>
+				<number>0</number>
+			</slot>
+		</sensors>
+		<shields power="2" max="6" room="4" start="false" img="room_shields_6">
+			<slot>
+				<direction>left</direction>
+				<number>0</number>
+			</slot>
+		</shields>
+		<teleporter power="1" max="1" room="2" start="false" />
+		<temporal power="1" max="1" room="9" start="false" />
+		<weapons power="2" max="5" room="13" start="true" img="room_weapons">
+			<slot>
+				<direction>up</direction>
+				<number>1</number>
+			</slot>
+		</weapons>
+	</systemList>
+	<weaponSlots>3</weaponSlots>
+	<droneSlots>2</droneSlots>
+	<weaponList missiles="5" count="3">
+		<weapon name="LOOT_DUSKBRINGER_1" />
+	</weaponList>
+	<droneList drones="16" count="2">
+		<drone name="DRONE_SHIELD_POWERLESS" />
+	</droneList>
+	<health amount="30" />
+	<maxPower amount="0" />
+	<crewCount amount="1" class="zoltan_monk" />
+	<crewCount amount="1" class="zoltan_devotee" />
+	<crewCount amount="1" class="zoltan" />
+	<crewCount amount="1" class="zoltan" />
+	<crewCount amount="1" class="zoltan_peacekeeper" />
+	<aug name="ZX_UNOPTIMIZED_ZOLTAN_SHIELD" />
+	<aug name="EX_LAB_ZOLTAN_OVERCLOCK" />
+</shipBlueprint>
+<augBlueprint name="ZX_UNOPTIMIZED_ZOLTAN_SHIELD">
+	<title id="aug_ZX_UNOPTIMIZED_ZOLTAN_SHIELD_title"/>
+	<desc id="aug_ZX_UNOPTIMIZED_ZOLTAN_SHIELD_desc"/>
+	<cost>20</cost>
+	<rarity>0</rarity>
+	<stackable>false</stackable>
+</augBlueprint>
+

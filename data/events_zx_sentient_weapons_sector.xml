@@ -181,7 +181,7 @@ Sentient Weapons speak like this :
 
 
 <event name="zx_sentient_weapon_guard">
-	<text>This Sector is protected by a Sentient Weapon Guard. The Sentient Weapons usuallly don't have Passerbys so they keep their Awareness High in any Case.</text> <!--Mephisto's Suggested Rewrite: As an extremely new faction in the galactic political landscape with few to no diplomatic connections yet, the Sentient Weapons seldom recieve tourists or friendly visitors and frequently must defend their recently claimed sectors from pirate and Rebel incursions along with occasional Engi strike forces. As such, your ship recieves no welome hail and you can expect to be treated with suspicion here- but despite common fears about vengeful AIs, they do not seem particularly antagonistic to organic life.-->
+	<text>As an extremely new faction in the galactic political landscape with few to no diplomatic connections yet, the Sentient Weapons seldom recieve tourists or friendly visitors and frequently must defend their recently claimed sectors from pirate and Rebel incursions along with occasional Engi strike forces. As such, your ship recieves no welome hail and you can expect to be treated with suspicion here- but despite common fears about vengeful AIs, they do not seem particularly antagonistic to organic life.</text> <!--Mephisto's Suggested Rewrite: -->
 	<choice>
 		<text>Ignore the guard.</text>
 		<event>

@@ -1,12 +1,17 @@
 <mod:findName type="event" name="ESTATE_LEGION_DEFEAT">
-    <mod-append:choice blue="true" req="LIST_ZX_SENTIENT_WEAPONS_CREW">
-        <text>TEXT STUFF</text>
-        <event>
-            <text>AAAA</text>
-            <choice hidden="true">
-                <text>Continue...</text>
-                <event load="COMBAT_CHECK"/>
-            </choice>
-        </event>
-    </mod-append:choice>
+	<mod:findLike type="choice" limit="1">        
+		<mod:findLike type="event" limit="1">     
+			<mod-append:choice hidden="true" req="LIST_ZX_SENTIENT_WEAPONS_CREW">
+				<text>(Sentient Weapon) Try to communicate with the Robots</text>
+				<event load="ZX_PINNACLE_STEAL"/>
+			</mod-append:choice>
+		</mod:findLike>
+	</mod:findLike>
 </mod:findName>
+
+<event name="ZX_PINNACLE_STEAL">
+	<text>You move out the Way from the Terminal and let your Sentient Weapon take over. As it's Claw Hand converges into a Spear-like shape, the Sentient Weapon pushes it into the Input Link of the terminal. Suddenly it's Sensor light starts flashing in different Colors, as your about to intervene you see one of the Large Robots fly infront of the Window of the Control Room. "</text>
+	<autoReward level="HIGH">standard</autoReward>
+	<crewMember amount="1" class="zx_sentient_weapon_elite"/>
+	<unlockCustomShip>PLAYER_SHIP_ZX_PINNACLE</unlockCustomShip>
+</event>

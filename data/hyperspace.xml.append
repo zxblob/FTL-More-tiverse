@@ -197,8 +197,22 @@
     </mod:findLike>
 </mod:findLike>
 
-<mod:findLike type="music">
-	
+<mod:findLike type="ships" limit="1">
+    <mod:findLike type="shipOrder" limit="1">
+        <!-- SET A -->
+        <mod-append:ship>PLAYER_SHIP_ZX_ZOLTAN_LIMIT</mod-append:ship>
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <!-- -->
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <mod-append:empty/>
+        <!-- -->
+        <mod-append:empty/>
+        <mod-append:empty/>
+    </mod:findLike>
 </mod:findLike>
     
 <events>	
@@ -260,5 +274,28 @@
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
+</mod:findLike>
+
+
+<mod:findLike type="ships" limit="1">
+	<mod-append:ship name="PLAYER_SHIP_ZX_ZOLTAN_LIMIT" a="true" b="false" c="false" />
+	<mod-append:customShip name="PLAYER_SHIP_ZX_ZOLTAN_LIMIT">
+		<hiddenAug>SHIP_LIMIT</hiddenAug>
+		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
+		<crewLimit>8</crewLimit>
+		<customReactor maxLevel="0"/>
+		<systemLimit>8</systemLimit>
+	</mod-append:customShip>
+</mod:findLike>
+<!-- Unoptimized Zoltan Shield: an augment (made by Neutrino) -->
+<mod:findLike type="augments">
+	<mod-append:aug name="ZX_UNOPTIMIZED_ZOLTAN_SHIELD">
+		<superShield>
+			<value>1</value>
+			<color r="0" g="220" b="210" a="0.8"/>
+			<shieldImage>ship/shield_base_bubble_white.png</shieldImage>
+		</superShield>
+		<locked/>
+	</mod-append:aug>
 </mod:findLike>
 
