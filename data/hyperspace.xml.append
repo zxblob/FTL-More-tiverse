@@ -243,39 +243,39 @@
 	<mod-append:script>data/zx_scripts/advanced_cloaking_upgrades.lua</mod-append:script>
 </mod:findLike>    
 
-
-
-
-
-
 <mod:findLike type="ships" limit="1">
-	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
+	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" secret="true">
+	<unlock variant="a" silent="false">
+		<type>4</type>
+	</unlock>
+	<unlock variant="b" silent="false">
+		<type>1</type>
+		<shipReq>PLAYER_SHIP_ZX_PINNACLE</shipReq>
+		<value>5</value>
+	</unlock>
+	<unlock variant="c" silent="false">
+		<type>1</type>
+		<shipReq>PLAYER_SHIP_ZX_PINNACLE_2</shipReq>
+		<value>5</value>
+	</unlock>
+</mod-append:ship>
+
 	<mod-append:customShip name="PLAYER_SHIP_ZX_PINNACLE">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
-</mod:findLike>
-
-<mod:findLike type="ships" limit="1">
-	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
 	<mod-append:customShip name="PLAYER_SHIP_ZX_PINNACLE_2">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
-</mod:findLike>
-
-
-<mod:findLike type="ships" limit="1">
-	<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="true" c="true" />
 	<mod-append:customShip name="PLAYER_SHIP_ZX_PINNACLE_3">
 		<hiddenAug>FOR_MULTIVERSE</hiddenAug>
 		<crewLimit>8</crewLimit>
 		<systemLimit>8</systemLimit>
 	</mod-append:customShip>
 </mod:findLike>
-
 
 <mod:findLike type="ships" limit="1">
 	<mod-append:ship name="PLAYER_SHIP_ZX_ZOLTAN_LIMIT" a="true" b="false" c="false" />
@@ -299,3 +299,8 @@
 	</mod-append:aug>
 </mod:findLike>
 
+<mod-append:ship name="PLAYER_SHIP_ZX_PINNACLE" a="true" b="false" c="false" secret="true">
+	<unlock variant="a" silent="false">
+		<type>4</type>
+	</unlock>
+</mod-append:ship>

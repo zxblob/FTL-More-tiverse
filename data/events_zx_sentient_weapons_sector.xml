@@ -14,7 +14,11 @@ IMPORTANT NOTE
 
 Sentient Weapons speak like this :
 - Similar to Lanius -> Mechanical and Short (still include "is" "are" and other small Words)
-- They Speak like this : [ (important) Noun or Name ] (( (important) verb) )) (adjective)
+- They Speak like this : [ (important) Noun or Name ] (( (important) verb) )) 
+[noun]
+((verb))
+(important) sometimes
+
 -->
 
 
@@ -321,25 +325,42 @@ Sentient Weapons speak like this :
             <text>Accept the hail.</text>
             <event> 
                 <text>"Oh thank Tuco, I'm so desperate that even the sight of a Feddie is a relief! I was just going for a harmless cargo run through what I thought was abandoned space when a horrifying teal ship full of robots showed up. The bastards crippled and boarded my ship, then zapped my screaming quartermaster until her organs cooked inside her body! I had to hide in a storage compartment while they killed her and took everything they could find, even the fuel supply. Please, if you have anything to spare I will be forever thankful! And I'll pay you, of course."</text> <!-- Scared of the Sentient Weapons since they are brutal against pirates, tells some horror story and you can either give him fuel or kill him -->
+            	<ship load="SHIP_PIRATE_ALL" hostile="false"/>
+            	<choice hidden="true">
+					<text>Give the terrified pirates some emergency fuel.</text>
+					<event load="ZX_PIRATE_SCARED_REWARD_LIST">
+					</event>
+				</choice>
+				<choice>
+					<text>These scumbags surrendered their right to emergency assistance the moment they flew the colors of pirates. Put them all to death.</text>
+					<event>
+						<ship hostile="true"/>
+					</event> 
+				</choice>	
             </event>
         </choice>
-		<choice>
-			<text>Give the terrified pirates some emergency fuel.</text>
-			<event>
-				<!--Add whatever rewards the pirate would give/other options for how much fuel to gift/sell here-->
-			</event>
-		</choice>
-		<choice>
-			<text>These scumbags surrendered their right to emergency assistance the moment they flew the colors of pirates. Put them all to death.</text>
-			<event>
-				<!--Add the fight with the damaged pirate here-->
-			</event> 
-		</choice>
 		<choice>
             <text>You don't answer to pirates. Just leave.</text>
             <event/>
         </choice>
     </event>
+ 	
+<eventList name="ZX_PIRATE_SCARED_REWARD_LIST">
+	<event>
+		<text>"Maybe you Feddies aint that bad after all ! Here have some leftovers form our last Raid."</text> <!--Mephi please rewrite-->
+		<item_modify>
+			<item type="fuel" min="-2" max="-4"/>
+			<item type="scrap" min="+20" max="+25"/>
+		</item_modify>
+	</event>
+	<event>
+		<text>"Thanks, i guess. Now leave us alone you damn Feddies!"</text> <!--Mephi please rewrite-->
+		<item_modify>
+			<item type="fuel" min="-2" max="-4"/>
+			<item type="scrap" min="+1" max="+3"/>
+		</item_modify>
+	</event>
+</eventList>	
  	
     
 <ship name="SENTIENT_WEAPON_ZX_TRANSPORT" auto_blueprint="MU_ZX_SENTIENT_WEAPON_TRANSPORT">

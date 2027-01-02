@@ -4,6 +4,7 @@
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Cataclysm</name>
 	<desc>After the Arcadia Corporation stole the blueprints for these ships, it tried building its own model, but forgot to add the cloaking system, which means this model won't be able to support this system in the future and has to rely on drones.</desc>
+	<unlock>Reach Sector 5 with Type B to unlock this Ship.</unlock>
 	<systemList>
 		<battery power="1" room="14" start="false" img="room_battery_18" />
 		<clonebay power="1" room="16" start="false">

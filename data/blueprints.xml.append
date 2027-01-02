@@ -634,6 +634,7 @@
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Frozen Titan</name>
 	<desc>This Cruiser is the last what is left of Pinnacle Robotics after it's Acquisition by Wentworth Innovations. They have managed to get a Sentient Weapon onboard of their Ship, after they told it of Zenith.</desc>
+	<unlock>Refuse the Orders of a Corporate CEO and recover the Ancient Technologie yourself with the help of on of the Ancient Technologies Kind.</unlock>
 	<systemList>
 		<battery power="1" room="18" start="false" img="room_battery" />
 		<cloaking power="1" room="19" start="true" img="room_cloaking_13" />
@@ -710,6 +711,7 @@
 	<class>Pinnacle Robotics Cruiser</class>
 	<name>Zenith Guardian</name>
 	<desc>The Zenith Guardian Cruiser was built with the help of the engi to further improve the offensive capabilities of the ship.</desc>
+	<unlock>Reach Sector 5 with Type A to unlock this Ship.</unlock>
 	<systemList>
 		<battery power="1" room="1" start="false" img="room_battery" />
 		<cloaking power="1" room="6" start="true" img="room_cloaking_12" />

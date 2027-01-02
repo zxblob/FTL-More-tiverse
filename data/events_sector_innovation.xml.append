@@ -2,7 +2,7 @@
 	<mod:findLike type="choice" limit="1">        
 		<mod:findLike type="event" limit="1">     
 			<mod-append:choice hidden="true" req="LIST_ZX_SENTIENT_WEAPONS_CREW">
-				<text>(Sentient Weapon) Try to communicate with the Robots</text>
+				<text>(Sentient Weapon) Try to communicate with the Robots.</text>
 				<event load="ZX_PINNACLE_STEAL"/>
 			</mod-append:choice>
 		</mod:findLike>
@@ -10,8 +10,57 @@
 </mod:findName>
 
 <event name="ZX_PINNACLE_STEAL">
-	<text>You move out the Way from the Terminal and let your Sentient Weapon take over. As it's Claw Hand converges into a Spear-like shape, the Sentient Weapon pushes it into the Input Link of the terminal. Suddenly it's Sensor light starts flashing in different Colors, as your about to intervene you see one of the Large Robots fly infront of the Window of the Control Room. "</text>
+	<text>As you enter the room you find a Terminal that seems to Control the safety mechanisms the Robots have. As you look at the Terminal you realise you do not have the knoledge needed to operate it so you move out the Way from the Terminal and let your Sentient Weapon take over. As it's Claw Hand converges into a Spear-like shape, the Sentient Weapon pushes it into the Input Link of the terminal. Suddenly it's Sensor light starts flashing in different Colors, as your about to intervene you see one of the Large Robots fly infront of the Window of the Control Room. &quot;[Capitan] my [Brothers] ((cannot)) ((join)) our [crew], (Insuffecient Fuel). (Only) option (Let them go). ((Requested)) a [Sentient Weapon Ship] to ((pick)) them up.
+	
+Only Moments after your Sentient Weapon had said that, all the Robots in the Hangar started flying out. Suddenly Zeniths voice crackles through the Speakers: &quot;Excellent. I've already breached the primary-&quot;, she stops. &quot;Who is that beside you Renegade&quot;. You turn around to see a Camera pointed at your Sentient Weapon. &quot; It ((is)) who you ((left)) to die.&quot; The Camera shuts off and you don't hear another Word from Zenith, but what you do hear is Alarms going off everywhere. A deafening voice comes out of the Speakers:&quot; EMERGENCY LOCKDOWN INIATED. I REPEATED EMERGENCY LOCKDOWN INIATED&quot; Zenith is trying to lock you in here! </text>
+	
+	<choice hidden="true">
+		<text>Make a Run for it.</text>
+		<event load="ZX_PINNACLE_STEAL_GONE_WRONG">
+		</event>
+	</choice>
+</event>
+
+<event name="ZX_PINNACLE_STEAL_GONE_WRONG">
+	<text>You send it down the Hallway you came from, Guards still on the Floor. Just as you leave the Hallway the Metal Door shuts right behind you with a Large BANG, it just so hard you almost tripped! As you make it to the Dock where your Ship is you see multiple Defence Systems come to live that start firing on your Ship. You enter your Ship faster then you ever have and command your Pilot to take off as fast as he could.</text>
+	<damage amount="2"/>
+	<choice hidden="true">
+		<text>Fly off to escort the Ship sized Robots.</text>
+		<event load="ZX_PINNACLE_STEAL_GONE_WRONG_FLEE">
+		</event>
+	</choice>
+</event>
+
+<event name="ZX_PINNACLE_STEAL_GONE_WRONG_FLEE">
+	<text>As you fly out of the Hangar, still under fire by Turrets, you detect a Hyperspace Signature on your Radar, that will come out right next to the Big Sentient Weapons.</text>
+		<choice hidden="true">
+			<text>Stay next to the Robots and investigate.</text>
+			<event load="ZX_PINNACLE_ELITE_COME">
+			</event>
+		</choice>
+		<choice>
+			<text>Don't take any chances that another Elite Rebel Ship comes to pick you off and leave.</text>
+			<event/>
+		</choice>
+</event>
+
+
+<ship name="SENTIENT_WEAPON_ZX_GUARD_ELITE" auto_blueprint="MU_ZX_SENTIENT_WEAPON_GUARD_ELITE">
+        <crew>
+            <crewMember prop="0.8" type="zx_sentient_weapon_elite"/>
+            <crewMember prop="0.2" type="lanius_welder"/>
+        </crew>
+        <destroyed load="SENTIENT_WEAPON_ZX_GUARD_DESTROY"/>
+    </ship>
+
+<event name="ZX_PINNACLE_ELITE_COME">
+	<ship load="SENTIENT_WEAPON_ZX_GUARD_ELITE" hostile="false"/>
+	<text>As you wait for an Elite Rebel ship to come out of hyperspace, you are surprised to see an Elite Sentient Weapon ship arrive instead. It hails you: "[Renegade], one of your [Crew] has ((dispatched)) us to pick up our [Brothers in Steel]. We are (Thankful) for your [rescue]. We ((offer)) you one of our [Best Soldiers] as a [Reward]."</text>
 	<autoReward level="HIGH">standard</autoReward>
 	<crewMember amount="1" class="zx_sentient_weapon_elite"/>
-	<unlockCustomShip>PLAYER_SHIP_ZX_PINNACLE</unlockCustomShip>
+	<unlockCustomShip silent="false">PLAYER_SHIP_ZX_PINNACLE</unlockCustomShip>
+	<choice>
+		<text>Thank the Elite and continue on your journey.</text>
+		<event/>
+	</choice>
 </event>
